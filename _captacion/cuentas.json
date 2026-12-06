@@ -1414,6 +1414,141 @@
    "semana": "2026-11-30",
    "estado": "Pendiente",
    "nota": "Solo Instagram y Facebook"
+  },
+  {
+   "instagram": "pastisseria_tarzan",
+   "negocio": "Pastisseria Tarzan",
+   "sector": "Pastelería",
+   "zona": "Montcada i Reixac",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "676 reseñas en Google; solo Instagram y Facebook"
+  },
+  {
+   "instagram": "means.beautystudio",
+   "negocio": "Means Beauty Studio",
+   "sector": "Pestañas y cejas",
+   "zona": "Nou Barris (Barcelona)",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "313 reseñas en Fresha; solo Instagram y Fresha"
+  },
+  {
+   "instagram": "bodyandsoulbadalona",
+   "negocio": "Body and Soul Tattoo",
+   "sector": "Tatuajes",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "137 reseñas; solo Facebook e Instagram; la cuenta no está confirmada del todo"
+  },
+  {
+   "instagram": "jardinetmontcada",
+   "negocio": "El Jardinet de Montcada",
+   "sector": "Cafetería",
+   "zona": "Montcada i Reixac",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "313 reseñas en Google; solo Instagram y Facebook"
+  },
+  {
+   "instagram": "maro_estetica",
+   "negocio": "MaRo Estética",
+   "sector": "Estética",
+   "zona": "Montcada i Reixac",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Casi 300 reseñas en Booksy; solo Booksy"
+  },
+  {
+   "instagram": "petit_salon_badalona",
+   "negocio": "Petit Salon",
+   "sector": "Peluquería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "88 reseñas en Google; sin web"
+  },
+  {
+   "instagram": "jessicahernandezaltapeluqueria",
+   "negocio": "Jessica Hernández Alta Peluquería y Estética",
+   "sector": "Peluquería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Web de plantilla gratuita de ueniweb; 77 reseñas en Booksy y 28 en Treatwell"
+  },
+  {
+   "instagram": "cafeteria_18.0_badalona",
+   "negocio": "Cafetería 18.0",
+   "sector": "Cafetería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "61 reseñas en Google; sin web"
+  },
+  {
+   "instagram": "toda_belleza_",
+   "negocio": "Toda Belleza",
+   "sector": "Estética",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Booksy, Treatwell, Fresha y Uala; sin web"
+  },
+  {
+   "instagram": "bardetapaslasmellizas",
+   "negocio": "Bar de Tapas Las Mellizas",
+   "sector": "Bar",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "9,8 en GastroRanking; sin web"
+  },
+  {
+   "instagram": "kayros_studioo",
+   "negocio": "Kayros",
+   "sector": "Uñas",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "40 reseñas en Booksy; sin web"
+  },
+  {
+   "instagram": "perruquerianeus_bdn",
+   "negocio": "Perruqueria Neus",
+   "sector": "Peluquería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Facebook y Fresha; 40 reseñas en Google"
+  },
+  {
+   "instagram": "tattysilvastudio",
+   "negocio": "Tatty Silva Studio",
+   "sector": "Uñas",
+   "zona": "Montcada i Reixac",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "42 reseñas en Booksy; sin web"
+  },
+  {
+   "instagram": "chestertattooink",
+   "negocio": "Chester Tattoo",
+   "sector": "Tatuajes",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "28 reseñas en Google; solo Instagram y TikTok"
+  },
+  {
+   "instagram": "free_style_for_men_",
+   "negocio": "Free Style for Men",
+   "sector": "Barbería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Fresha y Facebook; sin web"
   }
  ]
 }
