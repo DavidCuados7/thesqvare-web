@@ -297,6 +297,34 @@ dialog::backdrop{background:rgba(22,36,27,.55)}
 .enllac.ig{background:var(--groc);color:var(--fosc)}.enllac.ig .ic{background:var(--verd);color:var(--groc)}
 @media(max-width:760px){.jornada,.enllacos{grid-template-columns:1fr}.dia-joc h3{font-size:1.6rem}.enllac b{font-size:1.25rem}}
 
+
+/* ===== Millores mòbil ===== */
+@media(max-width:760px){
+  section{padding:64px 0}
+  h2{font-size:clamp(2.1rem,9vw,2.6rem)}
+  /* carrusels lliscants: Què fem, història i galeria */
+  .cards,.passos.cinc,.galeria{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:.8rem;margin-inline:-18px;padding:0 18px 12px;scroll-padding-inline:18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .cards::-webkit-scrollbar,.passos.cinc::-webkit-scrollbar,.galeria::-webkit-scrollbar{display:none}
+  .cards>.card{flex:0 0 78%;scroll-snap-align:start}
+  .passos.cinc>.pas{flex:0 0 70%;scroll-snap-align:start}
+  .galeria>.gi{flex:0 0 62%;scroll-snap-align:start}
+  .llisca{display:flex!important}
+  /* equips: foto petita, la llista primer a la vista */
+  .equips-grid .arc2{max-width:none;display:flex;align-items:center;gap:1rem}
+  .arc2 .foto{width:110px;flex:none;aspect-ratio:3/4}
+  .arc2 p{margin:0;font-size:1.15rem}
+  /* formulari: sense resum duplicat, botó gran */
+  .resum dl,.resum h3{display:none}
+  aside.resum{padding:1.2rem}
+  .resum .btn{margin-top:0;min-height:56px;font-size:1.05rem}
+  /* zones tàctils de 44px */
+  .equip .peu a{padding:.65rem 1.1rem}
+  .proposta button{min-height:40px;padding:0 .3rem}
+  .fem{margin-top:2.6rem}
+}
+.llisca{display:none;align-items:center;gap:.4rem;font-size:.78rem;color:var(--gris);margin-top:.2rem}
+.fosc .llisca{color:#97A597}
+
 /* ===== Pantalla d'entrada (com thesqvare.com) ===== */
 html.intro-on,html.intro-on body{overflow:hidden;height:100%}
 #intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;
@@ -425,6 +453,7 @@ html.intro-on,html.intro-on body{overflow:hidden;height:100%}
       </div>
       <div class="fem">
         <h3>Què <em>fem</em></h3>
+        <p class="llisca">Llisca per veure'n més →</p>
         <div class="cards">
           <article class="card rv"><div class="img" data-wrap><img data-src="escola" alt="Premini de l'ADE Fuster als Premis Molt Bàsquet 2026"></div><div class="t"><h4>Escola de bàsquet</h4><p>Els més petits aprenen jugant. El Premini, campió de lliga 2025/26.</p></div></article>
           <article class="card rv"><div class="img" data-wrap><img data-src="accio1" alt="Sènior de l'ADE Fuster campió de lliga"></div><div class="t"><h4>Competició federada</h4><p>Cinc equips a la FCBQ. El Sènior, campió de lliga 2025/26.</p></div></article>
@@ -487,7 +516,8 @@ html.intro-on,html.intro-on body{overflow:hidden;height:100%}
   <section class="historia" id="historia">
     <div class="wrap">
       <h2>Mig segle de <em>bàsquet</em></h2>
-      <div class="passos cinc">
+      <p class="llisca">Llisca per veure'n més →</p>
+        <div class="passos cinc">
         <div class="pas rv"><b>1976</b><h4>Neix l'ADE Fuster</h4><p>El club es funda al Col·legi Fuster de Santa Coloma de Gramenet.</p></div>
         <div class="pas rv"><b>2006·07</b><h4>Ascens a Primera Catalana</h4><p>El sènior masculí puja a Primera Catalana.</p></div>
         <div class="pas rv"><b>2011·12</b><h4>Ascens a Tercera Catalana</h4><p>Nou ascens per al primer equip.</p></div>
@@ -505,7 +535,8 @@ html.intro-on,html.intro-on body{overflow:hidden;height:100%}
     <div class="wrap">
       <h2>Vida de <em>club</em></h2>
       <p class="intro">Més fotos i la prèvia de cada partit a <a href="https://www.instagram.com/adefuster/" target="_blank" rel="noopener" style="color:var(--verd);font-weight:600">@adefuster</a>.</p>
-      <div class="galeria">
+      <p class="llisca">Llisca per veure'n més →</p>
+        <div class="galeria">
         <div class="gi rv" data-wrap><img data-src="g_campions" alt=""><span>Campions 2025/26</span></div>
         <div class="gi rv" data-wrap><img data-src="g_premis" alt=""><span>Premis Molt Bàsquet</span></div>
         <div class="gi rv" data-wrap><img data-src="g_presentacio" alt=""><span>Presentació del 50è</span></div>
