@@ -64,6 +64,9 @@
 | 2026-12-11 | plataforma barber | ¿Tu cliente se va con otro barbero? |
 | 2026-12-12 | bar | Cenas de empresa sin colgar el móvil. |
 | 2026-12-13 | antes barber | ¿Tu barbería aún se ve así? |
+| 2026-12-14 | plataforma bar | ¿Tu mesa la vende una app? |
+| 2026-12-16 | antes bar | ¿Tu bar en Google parece cerrado? |
+| 2026-12-18 | barber | Citas a deshoras, sin despertarte. |
 
 Publicaciones de comparación (plataforma vs. web propia): carrusel 2026-10-22 "¿Tus clientes reservan en una app que no es tuya?"
 Carrusel 2026-10-28 "¿Tus reservas son tuyas o de una app?"
@@ -73,3 +76,4 @@ Carrusel 2026-11-17 "¿Quién se queda con tus reservas?" (app de reservas vs. t
 Carrusel 2026-11-24 "Tu cliente quiere reservar contigo, no con una app" (app de reservas vs. tu web, Pack Completo)
 Carrusel 2026-12-02 "En fiestas, cada reserva cuenta. ¿Dónde la hacen?" (app de reservas vs. tu web, Pack Completo)
 Carrusel 2026-12-09 "¿Tus reservas van a una app o a tu web?" (app de reservas vs. tu web, Pack Completo)
+Reel 2026-12-14 "¿Tu mesa la vende una app?" (plataforma de reservas vs. tu web, Pack Completo; sin carrusel esta semana por el límite de 20/mes)
