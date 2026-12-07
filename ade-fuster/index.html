@@ -238,7 +238,7 @@ aside.resum{background:var(--fosc);color:#C9D3C8;border-radius:14px;padding:1.8r
 .pista h4{font-family:var(--serif);font-size:1.45rem;color:var(--verd)}
 .pista p{font-size:.92rem;color:var(--gris)}
 .pista a{font-size:.88rem;font-weight:600;color:var(--verd)}
-.contacte{display:grid;gap:.9rem;margin-top:1.6rem}
+.contacte{display:grid;gap:1.1rem;margin-top:.4rem}
 .contacte a{display:flex;gap:.8rem;align-items:center;text-decoration:none}
 .contacte svg{width:22px;height:22px;color:var(--verd);flex:none}
 .contacte small{display:block;color:var(--gris);font-size:.85rem}
@@ -272,6 +272,30 @@ dialog::backdrop{background:rgba(22,36,27,.55)}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.segell svg{animation:none}}
+
+
+/* Cada cap de setmana */
+.jornada{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2rem}
+.dia-joc{background:var(--blanc);border:1px solid var(--linea);border-radius:16px;padding:1.6rem;position:relative;overflow:hidden}
+.dia-joc::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;border:18px solid rgba(242,210,27,.35)}
+.cap-dia{display:inline-flex;align-items:baseline;gap:.4rem;background:var(--verd);color:var(--paper);border-radius:999px;padding:.35rem 1rem;font-size:.85rem}
+.cap-dia span{font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--groc)}
+.dia-joc h3{font-size:1.9rem;margin:.9rem 0 .8rem}
+.dia-joc ul{list-style:none;display:grid;gap:.1rem;margin-bottom:1rem}
+.dia-joc li{display:flex;gap:1rem;align-items:baseline;padding:.55rem 0;border-bottom:1px dashed var(--linea);font-weight:600}
+.dia-joc li b{font-family:var(--serif);font-size:1.5rem;color:var(--verd);min-width:64px}
+.dia-joc>a{font-size:.9rem;font-weight:700;color:var(--verd)}
+.enllacos{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.2rem}
+.enllac{display:flex;gap:1.1rem;align-items:center;text-decoration:none;border-radius:16px;padding:1.4rem 1.6rem;transition:transform .2s,box-shadow .2s}
+.enllac:hover{transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(0,0,0,.45)}
+.enllac .ic{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;flex:none}
+.enllac .ic svg{width:28px;height:28px}
+.enllac small{display:block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.enllac b{display:block;font-family:var(--serif);font-size:1.45rem;line-height:1.1;margin:.15rem 0}
+.enllac em{font-style:normal;font-size:.88rem;opacity:.85}
+.enllac.fcbq{background:var(--fosc);color:#E7DFC8}.enllac.fcbq .ic{background:var(--groc);color:var(--fosc)}
+.enllac.ig{background:var(--groc);color:var(--fosc)}.enllac.ig .ic{background:var(--verd);color:var(--groc)}
+@media(max-width:760px){.jornada,.enllacos{grid-template-columns:1fr}.dia-joc h3{font-size:1.6rem}.enllac b{font-size:1.25rem}}
 
 /* ===== Pantalla d'entrada (com thesqvare.com) ===== */
 html.intro-on,html.intro-on body{overflow:hidden;height:100%}
@@ -347,7 +371,7 @@ html.intro-on,html.intro-on body{overflow:hidden;height:100%}
       <li><a href="#partits">Partits</a></li>
       <li><a href="#equips">Equips</a></li>
       <li><a href="#historia">Història</a></li>
-      <li><a href="#onsom">On som</a></li>
+      <li><a href="#onsom">Contacte</a></li>
     </ul>
     <a class="btn btn-verd" href="#apuntat"><svg><use href="#i-pilota"/></svg>Apunta't</a>
     <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menuLlista">Menú</button>
@@ -364,7 +388,7 @@ html.intro-on,html.intro-on body{overflow:hidden;height:100%}
         <p class="sub">L'Associació Deportiva Escolar Fuster fa bàsquet a Santa Coloma de Gramenet des de 1976. Aquest 2026 celebrem 50 anys, i ho fem com a campions: el Sènior i el Premini van guanyar la lliga la temporada passada.</p>
         <div class="acciones">
           <a class="btn btn-verd" href="#apuntat"><svg><use href="#i-pilota"/></svg>Vull jugar a l'ADE</a>
-          <a class="btn btn-linea" href="#partits">Propers partits</a>
+          <a class="btn btn-linea" href="#partits">Horaris i partits</a>
         </div>
         <div class="dades">
           <div><b>1976</b><span>any de fundació</span></div>
@@ -411,16 +435,36 @@ html.intro-on,html.intro-on body{overflow:hidden;height:100%}
     </div>
   </section>
 
-  <!-- PANTALLA 3 · PARTITS (editar l'array PARTITS al final) -->
+  <!-- PANTALLA 3 · PARTITS: horaris fixos + enllaços (no cal actualitzar res) -->
   <section class="partits" id="partits">
     <div class="wrap">
-      <h2>Partits i <em>resultats</em></h2>
-      <p class="intro">Els propers partits de l'ADE Fuster i els últims resultats.</p>
-      <h3 class="grup">Propers partits</h3>
-      <div class="llista rv" id="llistaPropers"></div>
-      <h3 class="grup">Últims resultats</h3>
-      <div class="llista rv" id="llistaResultats"></div>
-      <p class="peu-llista">Resta de categories, horaris i classificacions al <a href="https://www.basquetcatala.cat/club/143" target="_blank" rel="noopener">calendari de la FCBQ ↗</a></p>
+      <h2>Cada cap de <em>setmana</em></h2>
+      <p class="intro">Quan juguem a casa, ens trobes aquí. Vine a animar: la grada també juga.</p>
+      <div class="jornada">
+        <article class="dia-joc rv">
+          <div class="cap-dia"><span>Dissabte</span><b>al matí</b></div>
+          <h3>Pista Col·legi Fuster</h3>
+          <ul><li><b>9:00</b>Mini</li><li><b>10:30</b>Preinfantil</li><li><b>12:00</b>Cadet</li></ul>
+          <a href="https://www.google.com/maps/search/?api=1&query=Carrer+del+Rosari+8+08921+Santa+Coloma+de+Gramenet" target="_blank" rel="noopener">Com arribar ↗</a>
+        </article>
+        <article class="dia-joc rv">
+          <div class="cap-dia"><span>Diumenge</span><b>al matí</b></div>
+          <h3>Pavelló del Raval</h3>
+          <ul><li><b>10:30</b>Sots-25</li><li><b>12:00</b>Sènior</li></ul>
+          <a href="https://www.google.com/maps/search/?api=1&query=Poliesportiu+del+Raval+Santa+Coloma+de+Gramenet" target="_blank" rel="noopener">Com arribar ↗</a>
+        </article>
+      </div>
+      <div class="enllacos">
+        <a class="enllac fcbq rv" href="https://www.basquetcatala.cat/club/143" target="_blank" rel="noopener">
+          <span class="ic"><svg><use href="#i-pilota"/></svg></span>
+          <span><small>Federació Catalana de Bàsquet</small><b>Calendari, resultats i classificacions</b><em>Sempre al dia, de tots els equips ↗</em></span>
+        </a>
+        <a class="enllac ig rv" href="https://www.instagram.com/adefuster/" target="_blank" rel="noopener">
+          <span class="ic"><svg><use href="#i-ig"/></svg></span>
+          <span><small>@adefuster</small><b>Match day, resultats i cròniques</b><em>Cada setmana, amb les paraules dels entrenadors ↗</em></span>
+        </a>
+      </div>
+      <p class="peu-llista">Els horaris són els habituals com a local; el calendari oficial de cada jornada és el de la FCBQ.</p>
     </div>
   </section>
 
@@ -528,13 +572,10 @@ html.intro-on,html.intro-on body{overflow:hidden;height:100%}
   <!-- PANTALLA 9 · ON SOM -->
   <section id="onsom">
     <div class="wrap">
-      <h2>On <em>juguem</em></h2>
+      <h2>Parla amb <em>nosaltres</em></h2>
+      <p class="intro">Per apuntar-te, patrocinar el club o qualsevol dubte. Les pistes on juguem són a <a href="#partits" style="color:var(--verd);font-weight:600">Cada cap de setmana</a>.</p>
       <div class="onsom">
         <div>
-          <div class="pistes">
-            <div class="pista rv"><h4>Pista Col·legi Fuster</h4><p>Carrer del Rosari, 8 · Santa Coloma de Gramenet</p><p>Mini, Preinfantil i Cadet · dissabtes al matí</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Carrer+del+Rosari+8+08921+Santa+Coloma+de+Gramenet">Com arribar ↗</a></div>
-            <div class="pista rv"><h4>Pavelló del Raval</h4><p>Carrer d'En Ginesta, s/n · 08923 Santa Coloma de Gramenet</p><p>Sots-25 i Sènior · diumenges al matí</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Poliesportiu+del+Raval+Santa+Coloma+de+Gramenet">Com arribar ↗</a></div>
-          </div>
           <div class="contacte">
             <a href="https://wa.me/34642635890" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>Escriu-nos per WhatsApp<small>642 63 58 90</small></span></a>
             <a href="tel:+34933917954"><svg><use href="#i-tel"/></svg><span>Telèfon<small>933 91 79 54</small></span></a>
@@ -560,14 +601,14 @@ html.intro-on,html.intro-on body{overflow:hidden;height:100%}
 <nav class="barra" aria-label="Accions ràpides">
   <a href="https://wa.me/34642635890" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
   <a class="principal" href="#apuntat"><svg><use href="#i-pilota"/></svg>Apunta't</a>
-  <a href="#onsom"><svg><use href="#i-pin"/></svg>On som</a>
+  <a href="#onsom"><svg><use href="#i-mail"/></svg>Contacte</a>
 </nav>
 
 <dialog id="dlgInclou">
   <div class="dlg">
     <h3>La web del <em>Fuster</em></h3>
     <ul>
-      <li><b>Partits i resultats</b><span>Els propers partits i els últims resultats de cada equip, actualitzats cada setmana.</span></li>
+      <li><b>Horaris i partits sense manteniment</b><span>Els horaris de cada equip i accés directe al calendari oficial de la FCBQ i als resultats d'Instagram: sempre al dia sense tocar la web.</span></li>
       <li><b>Inscripcions per WhatsApp</b><span>Les famílies demanen una prova i el missatge arriba ja escrit al WhatsApp del club.</span></li>
       <li><b>Equips i pistes</b><span>Cada equip amb el seu nivell, dia i pavelló, i el botó per arribar-hi amb Google Maps.</span></li>
       <li><b>Espai per als patrocinadors</b><span>Els 20 comerços de la temporada ben visibles, i un lloc per als que vulguin sumar-se.</span></li>
@@ -589,19 +630,7 @@ const EQUIPS = [
   {nom:"Preinfantil", nivell:"U13",               text:"Primera competició federada: aprendre a jugar en equip. Entrenador: Samuel Fernández.", on:"Pista Col·legi Fuster", dia:"Dissabte · 10:30"},
   {nom:"Mini",        nivell:"1r any · Nivell B", text:"On comença tot. Fonaments del bàsquet a través del joc. Entrenador: Ferran Pérez.", on:"Pista Col·legi Fuster", dia:"Dissabte · 9:00"}
 ];
-/* PARTITS: actualitzar cada setmana (fonts: Instagram del club i FCBQ).
-   res: "" si encara no s'ha jugat; "66-55" un cop acabat (primer el local).
-   data: "AAAA-MM-DD" als propers partits; si passa la data sense resultat, el partit s'amaga sol. */
-const PARTITS = [
-  {cat:"Sots-25",     j:"Jornada 6", data:"2026-11-08", dia:"Dg 8 nov",   hora:"18:30", local:"Bàsquet Neus",           visitant:"ADE Fuster",        on:"Pavelló La Bastida",     res:""},
-  {cat:"Mini",        j:"Jornada 7", data:"2026-11-21", dia:"Ds 21 nov",  hora:"09:00", local:"ADE Fuster",             visitant:"CB Santa Coloma B", on:"Pista Col·legi Fuster",  res:""},
-  {cat:"Sènior",      j:"Jornada 2 (ajornat)", dia:"Ds 31 oct",  hora:"",      local:"CB Pedagogium",          visitant:"ADE Fuster",        on:"Barcelona",              res:"66-55"},
-  {cat:"Mini",        j:"Jornada 3",           dia:"17-18 oct",  hora:"",      local:"Bàsquet Mamuts",         visitant:"ADE Fuster",        on:"Fora de casa",           res:"49-82"},
-  {cat:"Cadet",       j:"Jornada 3",           dia:"17-18 oct",  hora:"",      local:"Vedruna Gràcia",         visitant:"ADE Fuster",        on:"Fora de casa",           res:"56-67"},
-  {cat:"Preinfantil", j:"Jornada 3",           dia:"17-18 oct",  hora:"",      local:"Jesuïtes Casp",          visitant:"ADE Fuster",        on:"Fora de casa",           res:"48-45"},
-  {cat:"Sots-25",     j:"Jornada 3",           dia:"17-18 oct",  hora:"",      local:"AEB Dimonis",            visitant:"ADE Fuster",        on:"Fora de casa",           res:"64-55"},
-  {cat:"Sènior",      j:"Jornada 3",           dia:"17-18 oct",  hora:"",      local:"CB Joventut Castelldefels", visitant:"ADE Fuster",     on:"Castelldefels",          res:"72-66"}
-];
+
 /* ================================================================== */
 
 const $=s=>document.querySelector(s);
@@ -611,18 +640,6 @@ document.querySelectorAll("img[data-src]").forEach(i=>{
   i.onerror=()=>w&&w.classList.add("sense-img");
   i.src=FOTOS[i.dataset.src];
 });
-
-// partits
-const fila=p=>{
-  const casa=p.local==="ADE Fuster", [l,v]=(p.res||"").split("-").map(Number);
-  const guanya=p.res&&((casa&&l>v)||(!casa&&v>l));
-  return `<div class="fila"><div class="dia">${p.dia}<small>${p.hora?p.hora+" h":p.j}</small></div>
-    <div class="vs">${p.local} – ${p.visitant}<small>${p.cat} · ${p.j} · ${p.on}</small></div>
-    <span class="xip ${casa?"local":""}">${casa?"Local":"Visitant"}</span>
-    <span class="res ${p.res?(guanya?"guanya":"perd"):""}">${p.res||""}</span></div>`};
-const avui=new Date().toISOString().slice(0,10); /* un partit sense resultat que ja ha passat s'amaga sol */
-$("#llistaPropers").innerHTML=PARTITS.filter(p=>!p.res&&(!p.data||p.data>=avui)).map(fila).join("")||'<div class="fila"><div class="vs">Calendari pendent de publicar</div></div>';
-$("#llistaResultats").innerHTML=PARTITS.filter(p=>p.res).map(fila).join("");
 
 // equips
 $("#llistaEquips").innerHTML=EQUIPS.map((e,i)=>`
