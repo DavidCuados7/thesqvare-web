@@ -1,1662 +1,1662 @@
 {
-  "descripcion": "Registro de todas las cuentas propuestas para seguir. El agente semanal no repite ninguna de esta lista.",
-  "doc": "https://claude.ai/code/artifact/91354fab-0103-4369-995a-6a78dee32dc6",
-  "cuentas": [
-    {
-      "instagram": "lorenahairstudio",
-      "negocio": "Lorena Hair Studio",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "goen_estilistas",
-      "negocio": "GoEn Estilistes",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "monicaroovi",
-      "negocio": "Mónica Roovi",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "moss.hairsalon",
-      "negocio": "MOSS Hair Salon",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "urbanbarcelona82",
-      "negocio": "Urban salón de belleza",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "barberiaprince",
-      "negocio": "Barbería Prince",
-      "sector": "Barbería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Cliente",
-      "nota": "Cliente o en negociación: no proponer"
-    },
-    {
-      "instagram": "paulasalazarbeauty__",
-      "negocio": "PaulaSalazar Beauty",
-      "sector": "Cejas y pestañas",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "barber_fondo",
-      "negocio": "Barber Fondo",
-      "sector": "Barbería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "laurasoulestilistes",
-      "negocio": "Laura Soul Estilistes",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "urban28_estilistas_barbershop",
-      "negocio": "URBAN 28",
-      "sector": "Peluquería y barbería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "blowhairsalonbcn",
-      "negocio": "Blow hair salon",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "beautybyelisabeth0",
-      "negocio": "Beauty by Elisabeth",
-      "sector": "Peluquería y estética",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "nirvana_peluqueria",
-      "negocio": "Peluquería Nirvana",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "marias.spa.salon",
-      "negocio": "MARIA'S",
-      "sector": "Uñas y spa",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "conchinails",
-      "negocio": "CG Conchi Luxe Spa",
-      "sector": "Uñas y spa",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "pao.nailsbeautysalon",
-      "negocio": "Pao Nails & Beauty",
-      "sector": "Uñas",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "beautymoodbcn",
-      "negocio": "Beauty Mood Studio",
-      "sector": "Cejas y pestañas",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "el_racodepiscis",
-      "negocio": "El Racó de Piscis",
-      "sector": "Masajes",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Cliente",
-      "nota": "Cliente o en negociación: no proponer"
-    },
-    {
-      "instagram": "circular_tattoo",
-      "negocio": "Circular Tattoo",
-      "sector": "Tatuajes",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "gomina2perruquers",
-      "negocio": "Gomina 2 Perruquers",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "esteticovalle",
-      "negocio": "Centro Médico Estético Valle",
-      "sector": "Medicina estética",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "vittalesteticaavanzada",
-      "negocio": "Vittal Estética Avanzada",
-      "sector": "Estética",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "centre_mimat",
-      "negocio": "Centre Mima't",
-      "sector": "Estética",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "almaaestetica",
-      "negocio": "Alma Estética",
-      "sector": "Estética",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "mirabellestetica",
-      "negocio": "Mirabelle",
-      "sector": "Estética",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "esteticaimatgespa",
-      "negocio": "Estètica Imatge Spa",
-      "sector": "Estética y spa",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "crossfit_santacoloma",
-      "negocio": "CrossFit Santa Coloma",
-      "sector": "CrossFit",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "escueladekaratejmartinez",
-      "negocio": "Karate J. Martínez",
-      "sector": "Artes marciales",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "newdojang_kbgramenet",
-      "negocio": "New Dojang KB Gramenet",
-      "sector": "Kickboxing",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "paiyogastudio",
-      "negocio": "Pai Yoga Studio",
-      "sector": "Yoga",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "barjotacabrera",
-      "negocio": "Bar Jota Cabrera",
-      "sector": "Bar de tapas",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "mywaybyel9",
-      "negocio": "My Way 9",
-      "sector": "Bar",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "lasantacafe",
-      "negocio": "La Santa",
-      "sector": "Cafetería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "tapasmasymas",
-      "negocio": "Tapas & Más",
-      "sector": "Bar restaurante",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "pizzicato.go",
-      "negocio": "Pizzicato Go!",
-      "sector": "Pizzería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "nararestaurantbcn",
-      "negocio": "Nara restaurant japonès",
-      "sector": "Restaurante japonés",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "sus.cakes",
-      "negocio": "Su's Cakes",
-      "sector": "Pastelería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "dulciurilecrengutei",
-      "negocio": "Dulciurile Crengutei",
-      "sector": "Pastelería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "cafeteriapaladar_",
-      "negocio": "Cafetería Paladar",
-      "sector": "Cafetería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "floristeria_major",
-      "negocio": "Floristeria Major",
-      "sector": "Floristería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "sakura.floresymas",
-      "negocio": "Floristería Sakura",
-      "sector": "Floristería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "cloverwoman",
-      "negocio": "Cloverwoman",
-      "sector": "Moda",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "femakids",
-      "negocio": "Fema Kids",
-      "sector": "Moda infantil",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "joyeriaartesaniaortiz",
-      "negocio": "Joyería Ortiz",
-      "sector": "Joyería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-10-12",
-      "estado": "Seguida",
-      "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
-    },
-    {
-      "instagram": "code.pilatesstudio",
-      "negocio": "Code Pilates Studio",
-      "sector": "Pilates",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://classpass.com/studios/code-pilates-studio-badalona. Web actual: Solo Instagram + ClassPass."
-    },
-    {
-      "instagram": "alma.salondebellezabadalona",
-      "negocio": "ALMA Salón de Belleza",
-      "sector": "Uñas y estética",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://booksy.com/es-es/138263_alma-salon-de-belleza_salon-de-unas_48852_badalona. Web actual: Solo Booksy + Treatwell."
-    },
-    {
-      "instagram": "dasbarberstudio",
-      "negocio": "DAS Barber Studio",
-      "sector": "Barbería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://booksy.com/es-es/152384_das-barber-studio_barberia_48863_barcelona. Web actual: Solo Booksy."
-    },
-    {
-      "instagram": "restaurantlandreuenc",
-      "negocio": "L'Andreuenc – Casa de Menjars",
-      "sector": "Restaurante",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://www.timeout.cat/barcelona/ca/restaurants/landreuenc. Web actual: Solo Instagram (Time Out enlaza su IG como web)."
-    },
-    {
-      "instagram": "sukha.beautysalon",
-      "negocio": "Sukha Beauty Salon",
-      "sector": "Estética",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://www.treatwell.es/establecimiento/sukha-beauty-salon/. Web actual: Solo Treatwell + Fresha."
-    },
-    {
-      "instagram": "oaxaca.brunch",
-      "negocio": "Oaxaca Café y Brunch",
-      "sector": "Cafetería",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://www.casicinco.com/restaurante/barcelona/oaxaca-cafe-y-brunch-badalona. Web actual: Solo Instagram."
-    },
-    {
-      "instagram": "latapaderadesantandreu",
-      "negocio": "La Tapadera de Sant Andreu",
-      "sector": "Bar de menú y tapas",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://pidemesa.es/restaurantes/barcelona/barcelona/la-tapadera-de-sant-andreu. Web actual: Solo Instagram + plataformas de reserva."
-    },
-    {
-      "instagram": "apex.salon_",
-      "negocio": "Apex Salon",
-      "sector": "Uñas, cejas y pestañas",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://booksy.com/es-es/19734_apex-salon_salon-de-unas_48863_barcelona. Web actual: Solo Booksy (apexsalon.es hoy es spam)."
-    },
-    {
-      "instagram": "florscassi",
-      "negocio": "Flors Cassi",
-      "sector": "Floristería",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://buscafloristeria.com/cataluna/barcelona/badalona/cassi-flores-y-plantas/. Web actual: Solo Instagram."
-    },
-    {
-      "instagram": "thegallery_tattoo",
-      "negocio": "The Gallery Tattoo",
-      "sector": "Tatuajes",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://www.paginasamarillas.es/f/badalona/the-gallery-tattoo-badalona-_233417138_000000001.html. Web actual: Solo Instagram + Facebook."
-    },
-    {
-      "instagram": "plantazero_barbers",
-      "negocio": "Planta Zero Barbers",
-      "sector": "Barbería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://booksy.com/es-es/131943_planta-zero-barbers_barberia_48863_barcelona. Web actual: Solo Booksy + Facebook."
-    },
-    {
-      "instagram": "latrobada_bdn",
-      "negocio": "Bar La Trobada",
-      "sector": "Bar",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://gastroranking.es/r/bar-la-trobada_274730/. Web actual: Solo Instagram + Facebook."
-    },
-    {
-      "instagram": "7starbarberbcn",
-      "negocio": "7star Barbershop",
-      "sector": "Barbería",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://booksy.com/es-es/612_peluqueria-7star-barbershop_barberia_48852_badalona. Web actual: Solo Booksy (su «web» es YouTube)."
-    },
-    {
-      "instagram": "ungleriadelcentre",
-      "negocio": "L'Ungleria del Centre",
-      "sector": "Uñas",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://www.bodas.net/belleza-novias/la-ungleria-del-centre--e152023. Web actual: Solo Instagram + Facebook."
-    },
-    {
-      "instagram": "eire_fisio",
-      "negocio": "Eire Esport i Rehabilitació",
-      "sector": "Fisioterapia",
-      "zona": "Badalona",
-      "semana": "2026-10-19",
-      "estado": "Pendiente",
-      "nota": "Ficha: https://www.efisioterapia.net/clinicas/3179-eire-esport-i-rehabilitacio. Web actual: Solo Instagram + Facebook."
-    },
-    {
-      "instagram": "house.of_fades",
-      "negocio": "House of Fades Sagrera",
-      "sector": "Barbería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-12",
-      "estado": "Pendiente",
-      "nota": "Ejecución extra (15-18 oct), sin antigüedad. Jueves 15 oct"
-    },
-    {
-      "instagram": "diynails_sarria",
-      "negocio": "DIY Nails",
-      "sector": "Uñas",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-12",
-      "estado": "Pendiente",
-      "nota": "Ejecución extra (15-18 oct), sin antigüedad. Jueves 15 oct"
-    },
-    {
-      "instagram": "panxacontents",
-      "negocio": "Panxacontents",
-      "sector": "Bar",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-12",
-      "estado": "Pendiente",
-      "nota": "Ejecución extra (15-18 oct), sin antigüedad. Viernes 16 oct"
-    },
-    {
-      "instagram": "nailsvivienne",
-      "negocio": "Vivienne Nails Sarrià",
-      "sector": "Uñas y estética",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-12",
-      "estado": "Pendiente",
-      "nota": "Ejecución extra (15-18 oct), sin antigüedad. Viernes 16 oct"
-    },
-    {
-      "instagram": "glamour.nails_209",
-      "negocio": "Glamour Nails",
-      "sector": "Uñas",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-12",
-      "estado": "Pendiente",
-      "nota": "Ejecución extra (15-18 oct), sin antigüedad. Sábado 17 oct"
-    },
-    {
-      "instagram": "menudobar",
-      "negocio": "Menudo Ba-Bar",
-      "sector": "Bar",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-12",
-      "estado": "Pendiente",
-      "nota": "Ejecución extra (15-18 oct), sin antigüedad. Sábado 17 oct; límite con Pedralbes, comprobar que sigue abierto"
-    },
-    {
-      "instagram": "espaidimatge",
-      "negocio": "Espai d'Imatge Sagrera",
-      "sector": "Peluquería y estética",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-10-12",
-      "estado": "Pendiente",
-      "nota": "Ejecución extra (15-18 oct), sin antigüedad. Domingo 18 oct"
-    },
-    {
-      "instagram": "budycafe",
-      "negocio": "Budy Café",
-      "sector": "Cafetería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-12",
-      "estado": "Pendiente",
-      "nota": "Ejecución extra (15-18 oct), sin antigüedad. Domingo 18 oct; comprobar que sigue abierto"
-    },
-    {
-      "instagram": "barbero.mandri",
-      "negocio": "Bar Bero",
-      "sector": "Bar de tapas",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Lunes 26 oct. Ficha: https://gastroranking.es/r/bar-bero_47949/. Web actual: Solo Instagram + directorios."
-    },
-    {
-      "instagram": "tosifpeluqueria",
-      "negocio": "Barberia Tosif",
-      "sector": "Barbería",
-      "zona": "Sant Martí (Barcelona) · Besòs i el Maresme",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Lunes 26 oct. Barrio vecino de Sant Adrià. Ficha: https://booksy.com/es-es/39354_barberia-tosif_barberia_48863_barcelona. Web actual: Solo Booksy."
-    },
-    {
-      "instagram": "luzlatin_nails",
-      "negocio": "Luzlatin_nails",
-      "sector": "Uñas",
-      "zona": "Sant Martí (Barcelona) · Diagonal Mar",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Lunes 26 oct. Barrio vecino de Sant Adrià. Ficha: https://booksy.com/es-es/21732_luzlatin-nails_salon-de-unas_48863_barcelona. Web actual: Solo Booksy + TikTok."
-    },
-    {
-      "instagram": "cafedoremandri",
-      "negocio": "Café Doré Mandri",
-      "sector": "Bar-cafetería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Martes 27 oct. Ficha: https://gastroranking.es/r/cafe-dore-mandri_48750/. Web actual: Solo IG + Facebook. Comprobar que no es cadena (@cafe_dore)."
-    },
-    {
-      "instagram": "rr_labarberia470",
-      "negocio": "RR la barbería 470",
-      "sector": "Barbería",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Martes 27 oct. Ficha: https://booksy.com/es-es/116285_rr-la-barberia-470_barberia_48930_sant-adria-de-besos. Web actual: Solo Booksy + Fresha."
-    },
-    {
-      "instagram": "cocolashesbcn",
-      "negocio": "Coco Lashes Bcn",
-      "sector": "Pestañas y uñas",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Martes 27 oct. Ficha: https://booksy.com/es-es/180111_coco-lashes-bcn_cejas-y-pestanas_48863_barcelona. Web actual: Solo Booksy + Treatwell."
-    },
-    {
-      "instagram": "elpaudesarria",
-      "negocio": "Pau de Sarrià",
-      "sector": "Bar-restaurante",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Miércoles 28 oct. Ficha: https://latocineria.es/pau-de-sarria/. Web actual: Solo IG + directorios."
-    },
-    {
-      "instagram": "albert.peluqueria",
-      "negocio": "Albert Barber Shop",
-      "sector": "Barbería",
-      "zona": "Sant Martí (Barcelona) · Besòs i el Maresme",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Miércoles 28 oct. Barrio vecino de Sant Adrià. Ficha: https://booksy.com/es-es/95808_albert-barber-shop_barberia_48863_barcelona. Web actual: Solo Booksy."
-    },
-    {
-      "instagram": "mkesmalteriabcn",
-      "negocio": "MK Esmaltería y Estética",
-      "sector": "Uñas y estética",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Miércoles 28 oct. Ficha: https://www.treatwell.es/establecimiento/mk-esmalteria-y-estetica/. Web actual: Wix gratuita + Treatwell."
-    },
-    {
-      "instagram": "acbarbersalon",
-      "negocio": "Angel Charco Barber Salon",
-      "sector": "Barbería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Jueves 29 oct. Ficha: https://booksy.com/es-es/123614_angel-charco-barber-salon_barberia_48863_barcelona. Web actual: Solo Booksy."
-    },
-    {
-      "instagram": "carla_terapeuta_holistic",
-      "negocio": "Zen Holistic",
-      "sector": "Masajes",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Jueves 29 oct. Ficha: https://booksy.com/es-es/142612_zen-holistic_masajes_48863_barcelona. Web actual: Solo Booksy + SumUp. IG con nombre de la terapeuta (enlazado desde Booksy)."
-    },
-    {
-      "instagram": "charles.beauty",
-      "negocio": "Hair by Charles",
-      "sector": "Peluquería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Jueves 29 oct. Ficha: https://booksy.com/es-es/129356_hair-by-charles-barcelona_peluqueria_48863_barcelona. Web actual: Solo Booksy + Treatwell + Facebook."
-    },
-    {
-      "instagram": "raquel_doley",
-      "negocio": "Doley Assessoria i Imatge Personal",
-      "sector": "Peluquería e imagen",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Viernes 30 oct. Ficha: https://booksy.com/es-es/158862_doley-assessoria-i-imatge-personal_peluqueria_48863_barcelona. Web actual: Solo Booksy. IG con nombre de la dueña (enlazado desde Booksy)."
-    },
-    {
-      "instagram": "airesdebellezasantadria",
-      "negocio": "Aires de Belleza",
-      "sector": "Estética",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Viernes 30 oct. Ficha: https://www.treatwell.es/establecimiento/aires-de-belleza/. Web actual: Solo Treatwell."
-    },
-    {
-      "instagram": "abaqueperruqueria",
-      "negocio": "Abaque Perruqueria",
-      "sector": "Peluquería",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-10-26",
-      "estado": "Pendiente",
-      "nota": "Viernes 30 oct. Ficha: https://www.fresha.com/lvp/abaque-perruqueria-carrer-de-les-monges-sant-adria-de-besos-BK1WPJ. Web actual: Fresha sin activar + Facebook."
-    },
-    {
-      "instagram": "fujitaka_teppan",
-      "negocio": "Fujitaka",
-      "sector": "Restaurante japonés",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Lunes · 1.251 reseñas y sin web para carta ni reservas · Solo Instagram + Facebook"
-    },
-    {
-      "instagram": "nailsbymarluc.es",
-      "negocio": "Nails by Marluc",
-      "sector": "Uñas",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Lunes · 665 reseñas 4,9 y ninguna web propia · Solo Booksy"
-    },
-    {
-      "instagram": "rayanthebarber",
-      "negocio": "Rayan's Barber",
-      "sector": "Barbería",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Lunes · 259 reseñas 5,0; todo pasa por Booksy · Solo Booksy"
-    },
-    {
-      "instagram": "bar.manhattanbdn",
-      "negocio": "Bar Manhattan",
-      "sector": "Bar de tapas",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Martes · 532 reseñas en Google y la carta sin web · Solo Instagram + directorios"
-    },
-    {
-      "instagram": "nina.theclub",
-      "negocio": "Nina Self Care Club",
-      "sector": "Uñas y estética",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Martes · 334 reseñas; marca cuidada que pide web propia · Solo Booksy"
-    },
-    {
-      "instagram": "sphairstudioo",
-      "negocio": "SP Hair Studio",
-      "sector": "Barbería",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Martes · 192 reseñas 5,0 y ninguna web · Solo Booksy"
-    },
-    {
-      "instagram": "mimate_esthetic",
-      "negocio": "Mímate esthetic",
-      "sector": "Estética",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Miércoles · 202 reseñas y tratamientos sin web que los ordene · Solo Booksy"
-    },
-    {
-      "instagram": "d.unabarbershop",
-      "negocio": "D-UNA Barbershop Studio",
-      "sector": "Barbería",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Miércoles · 181 reseñas; reservas propias le ahorran comisiones · Solo Booksy"
-    },
-    {
-      "instagram": "estilisteshaircafe",
-      "negocio": "Estilistes Hair Café",
-      "sector": "Peluquería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Miércoles · Peina novias y no tiene web donde enseñarlo · Solo Instagram + Bodas.net"
-    },
-    {
-      "instagram": "elsalondelidia",
-      "negocio": "El Salón de Lidia",
-      "sector": "Peluquería",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Jueves · 149 reseñas 5,0 y ninguna web propia · Solo Booksy"
-    },
-    {
-      "instagram": "pancake_pasteleria",
-      "negocio": "Pan Cake Fleca Pastisseria",
-      "sector": "Pastelería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Jueves · Tartas por encargo sin web para pedidos · Solo Instagram + Too Good To Go"
-    },
-    {
-      "instagram": "lashes_badalona",
-      "negocio": "Fetitxe Lashes Studio",
-      "sector": "Pestañas y estética",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Jueves · 103 reseñas 5,0; mil servicios sin web clara · Solo Booksy"
-    },
-    {
-      "instagram": "peluqueria_barberia_el_punt",
-      "negocio": "Peluquería Barbería El Punt",
-      "sector": "Peluquería y barbería",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Viernes · 155 reseñas 4,9 y solo Booksy y Facebook · Solo Booksy + Facebook"
-    },
-    {
-      "instagram": "selidortattoo",
-      "negocio": "Selidor Tattoo Studio",
-      "sector": "Tatuajes",
-      "zona": "Badalona",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Viernes · Portafolio solo en Instagram; web con galería y citas · Solo Instagram + directorios"
-    },
-    {
-      "instagram": "balam__studio",
-      "negocio": "Balam Studio",
-      "sector": "Tatuajes",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-02",
-      "estado": "Pendiente",
-      "nota": "Viernes · Pocas reseñas: una web le ayuda a salir en Google · Solo Instagram"
-    },
-    {
-      "instagram": "coralmardetapas",
-      "negocio": "Coral Mar de Tapas",
-      "sector": "Bar de tapas",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Lunes · 1.234 reseñas Google, sin web"
-    },
-    {
-      "instagram": "liniaestetica_sandreu",
-      "negocio": "Línia Estètica Sant Andreu",
-      "sector": "Estética",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Lunes · 772 reseñas Treatwell, solo apps"
-    },
-    {
-      "instagram": "novellabarberia",
-      "negocio": "Novella Barberia",
-      "sector": "Barbería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Lunes · 229 reseñas Booksy, solo Booksy"
-    },
-    {
-      "instagram": "elcomensalrestaurant",
-      "negocio": "El Comensal",
-      "sector": "Restaurante",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Martes · 817 reseñas Google, sin web"
-    },
-    {
-      "instagram": "salvajes_barbershop",
-      "negocio": "Salvajes Barber Shop",
-      "sector": "Barbería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Martes · 492 reseñas Booksy, solo Booksy"
-    },
-    {
-      "instagram": "kellanails_navas",
-      "negocio": "Kella Nails",
-      "sector": "Uñas",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Martes · 464 reseñas Treatwell, solo Treatwell"
-    },
-    {
-      "instagram": "la.vicicleta",
-      "negocio": "La Vicicleta",
-      "sector": "Vermutería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Miércoles · 602 reseñas Google, solo Instagram"
-    },
-    {
-      "instagram": "calma_terapias_de_peluqueria",
-      "negocio": "Calma Terapias de Peluquería",
-      "sector": "Peluquería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Miércoles · 414 reseñas Treatwell, solo apps"
-    },
-    {
-      "instagram": "sende.studio",
-      "negocio": "Sendé Studio",
-      "sector": "Barbería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Miércoles · 196 reseñas Booksy, solo Booksy"
-    },
-    {
-      "instagram": "llevatapes",
-      "negocio": "Llevatapes",
-      "sector": "Bar de vinos",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Jueves · 245 reseñas Google, dominio sin web activa"
-    },
-    {
-      "instagram": "lossantos_barberstudio",
-      "negocio": "Los Santos BarberStudio",
-      "sector": "Barbería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Jueves · 236 reseñas Booksy, solo apps"
-    },
-    {
-      "instagram": "coccolebarcelona",
-      "negocio": "Coccole Barcelona",
-      "sector": "Peluquería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Jueves · ~100 reseñas Treatwell, sin web"
-    },
-    {
-      "instagram": "pizzeriamaragall",
-      "negocio": "Pizzeria Maragall",
-      "sector": "Pizzería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Viernes · 4,9 Tripadvisor, web de plantilla eatbu"
-    },
-    {
-      "instagram": "sheilaportelahairsalon",
-      "negocio": "Sheila Portela Hair Salon",
-      "sector": "Peluquería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Viernes · 82 reseñas Booksy, sin web"
-    },
-    {
-      "instagram": "_beautynatura.fli",
-      "negocio": "Beauty Natura Estética",
-      "sector": "Estética y uñas",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-09",
-      "estado": "Pendiente",
-      "nota": "Viernes · Booksy + Treatwell, sin web"
-    },
-    {
-      "instagram": "churreria_manchega",
-      "negocio": "Xurrería Manchega",
-      "sector": "Churrería y cafetería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "Casi 2.000 reseñas Google, Solete Repsol; solo Instagram"
-    },
-    {
-      "instagram": "diamondnailsbcn",
-      "negocio": "Diamond Nails",
-      "sector": "Uñas y pestañas",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "959 reseñas 4,9 Treatwell; solo Treatwell + Fresha"
-    },
-    {
-      "instagram": "inici_restaurant",
-      "negocio": "L'inici",
-      "sector": "Restaurante",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "~940 reseñas 4,8; solo Instagram + Facebook"
-    },
-    {
-      "instagram": "la_canyella",
-      "negocio": "La Canyella",
-      "sector": "Restaurante",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "927 opiniones; solo Instagram + Facebook"
-    },
-    {
-      "instagram": "lorena_dorado_beauty_spa",
-      "negocio": "Lorena Dorado Centro Estética",
-      "sector": "Estética",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "430+ reseñas 4,9 Booksy; solo Booksy + Fresha"
-    },
-    {
-      "instagram": "teilorbarber",
-      "negocio": "Teilor Barber Shop",
-      "sector": "Barbería",
-      "zona": "Sant Martí (Barcelona)",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "253 reseñas 5,0 Booksy; Gran Via 1144, junto a Sant Adrià"
-    },
-    {
-      "instagram": "lataulavella",
-      "negocio": "La Taula Vella",
-      "sector": "Bar de tapas",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "735 reseñas; solo Instagram + Facebook"
-    },
-    {
-      "instagram": "barberia.labodega",
-      "negocio": "Barbería La Bodega",
-      "sector": "Barbería",
-      "zona": "Sant Martí (Barcelona)",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "213 reseñas 5,0 Booksy; dos locales (Maresme 210 y Rambla de Prim)"
-    },
-    {
-      "instagram": "elracodelcafesantacolomacentre",
-      "negocio": "El Racó del Cafè",
-      "sector": "Cafetería",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "722 reseñas Google; solo Instagram + Facebook"
-    },
-    {
-      "instagram": "bar.andurinas",
-      "negocio": "Bar Anduriñas",
-      "sector": "Bar de tapas",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "610 reseñas Google; solo Instagram + Facebook"
-    },
-    {
-      "instagram": "ana_fornieles",
-      "negocio": "Ana Fornieles",
-      "sector": "Uñas",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "127 reseñas 5,0 Booksy; solo Booksy"
-    },
-    {
-      "instagram": "idillicbcn",
-      "negocio": "Idíl·lic Restaurant",
-      "sector": "Restaurante",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "9,3 TheFork; dominio idillic.restaurant en 'próximamente'"
-    },
-    {
-      "instagram": "marmedinaestilistesbarber",
-      "negocio": "Salón Mar Medina Estilistas",
-      "sector": "Peluquería y barbería",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "58 reseñas 4,9 Booksy; solo Booksy + Fresha + Facebook"
-    },
-    {
-      "instagram": "addis.nails.19",
-      "negocio": "Addi's Nails",
-      "sector": "Uñas",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "Pocas reseñas públicas; solo Instagram + Fresha"
-    },
-    {
-      "instagram": "elrestaurantdelateneuadrianenc",
-      "negocio": "Restaurant Ateneu Adrianenc",
-      "sector": "Restaurante",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-11-16",
-      "estado": "Pendiente",
-      "nota": "14 reseñas Tripadvisor sin reclamar; solo Instagram + Facebook"
-    },
-    {
-      "instagram": "cafeseveral",
-      "negocio": "Several Cafè",
-      "sector": "Cafetería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "2.000 reseñas; comprobar si severalcafe.com funciona"
-    },
-    {
-      "instagram": "peluqueriaiestetica_mariamb",
-      "negocio": "Mariam B. Peluquería y Estética",
-      "sector": "Peluquería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "861 reseñas Treatwell, sin web"
-    },
-    {
-      "instagram": "mel_bellesa",
-      "negocio": "Mel Bellesa",
-      "sector": "Estética",
-      "zona": "Badalona",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "510 reseñas 5★ Treatwell, sin web"
-    },
-    {
-      "instagram": "barolivacafeteria",
-      "negocio": "Bar Oliva",
-      "sector": "Bar",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "1.461 reseñas Google, solo IG/TikTok"
-    },
-    {
-      "instagram": "unyozisalon",
-      "negocio": "Unyozi Salon",
-      "sector": "Peluquería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "Congrés-Indians; 341 reseñas Treatwell"
-    },
-    {
-      "instagram": "happynailsbdn",
-      "negocio": "Happy Nails BDN",
-      "sector": "Uñas",
-      "zona": "Badalona",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "269 reseñas Treatwell, sin web"
-    },
-    {
-      "instagram": "lafontdelasagrera",
-      "negocio": "La Font de la Sagrera",
-      "sector": "Restaurante",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "La Sagrera; web rota con datos de un camping"
-    },
-    {
-      "instagram": "embarcaderobdn",
-      "negocio": "Bar Cafetería Embarcadero",
-      "sector": "Bar-cafetería",
-      "zona": "Badalona",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "636 reseñas; carta en plantilla eatbu"
-    },
-    {
-      "instagram": "hairsalonbyjc_oficial",
-      "negocio": "Hair Salon by JC",
-      "sector": "Peluquería",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "La Sagrera; 288 reseñas Treatwell"
-    },
-    {
-      "instagram": "empanadasalmacen",
-      "negocio": "Almacén de Empanadas",
-      "sector": "Restaurante",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "~400 reseñas Google, solo IG"
-    },
-    {
-      "instagram": "pastisserialavila",
-      "negocio": "Pastisseria La Vila",
-      "sector": "Pastelería",
-      "zona": "Badalona",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "Solo Facebook + IG"
-    },
-    {
-      "instagram": "om.tao.badalona",
-      "negocio": "OM·TAO Badalona",
-      "sector": "Yoga",
-      "zona": "Badalona",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "Solo Momoyoga"
-    },
-    {
-      "instagram": "ukiyo.ramen_",
-      "negocio": "Ukiyo Ramen",
-      "sector": "Restaurante",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "Solo IG + Just Eat"
-    },
-    {
-      "instagram": "barberia_gilbert_bdn",
-      "negocio": "Barberia Gilbert BDN",
-      "sector": "Barbería",
-      "zona": "Badalona",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "46 reseñas, solo IG"
-    },
-    {
-      "instagram": "labonicafloristeria",
-      "negocio": "Floristeria La Bonica",
-      "sector": "Floristería",
-      "zona": "Badalona",
-      "semana": "2026-11-23",
-      "estado": "Pendiente",
-      "nota": "Pocas reseñas; solo Facebook + IG"
-    },
-    {
-      "instagram": "salontnails",
-      "negocio": "Salón T-Nails Mitre",
-      "sector": "Uñas",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "1.246 reseñas Treatwell; solo Linktree"
-    },
-    {
-      "instagram": "sc.susana.cosme",
-      "negocio": "Susana Cosme",
-      "sector": "Estética",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "1.135 reseñas Treatwell; web de plantilla One.com"
-    },
-    {
-      "instagram": "sotavent_bar",
-      "negocio": "Sotavent Cocktail Bar",
-      "sector": "Bar",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "Solo demo lovable.app sin autor; revisar antes de escribir"
-    },
-    {
-      "instagram": "navarroperruquers",
-      "negocio": "Peluquería Navarro",
-      "sector": "Peluquería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "889 reseñas Treatwell; dominio antiguo sin verificar"
-    },
-    {
-      "instagram": "enricbarber",
-      "negocio": "Enric Barber",
-      "sector": "Barbería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "660 reseñas Booksy"
-    },
-    {
-      "instagram": "nailsbyjudit",
-      "negocio": "Nails by Judit",
-      "sector": "Uñas",
-      "zona": "Sant Martí (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "141 reseñas Booksy"
-    },
-    {
-      "instagram": "gjsalons",
-      "negocio": "Gj Salons Perruqueries",
-      "sector": "Peluquería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "866 reseñas Treatwell"
-    },
-    {
-      "instagram": "thekingbarbershopbcn",
-      "negocio": "The King Barbershop",
-      "sector": "Barbería",
-      "zona": "Sant Martí (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "295 reseñas Booksy"
-    },
-    {
-      "instagram": "ronnaesthetic.glow",
-      "negocio": "Ronna Esthetic Glow",
-      "sector": "Estética",
-      "zona": "Sant Martí (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "52 reseñas Booksy"
-    },
-    {
-      "instagram": "the_barber_of_seville_bcn",
-      "negocio": "The Barber of Seville BCN",
-      "sector": "Barbería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "297 reseñas Booksy; web = microsite Booksy"
-    },
-    {
-      "instagram": "bloom.alisadosorganicos",
-      "negocio": "Bloom Alisados Orgánicos",
-      "sector": "Peluquería",
-      "zona": "Sant Adrià de Besòs",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "281 reseñas Booksy; mismo local que Lorena Dorado"
-    },
-    {
-      "instagram": "nara_beauty_nails",
-      "negocio": "Nara Beauty Nails",
-      "sector": "Uñas",
-      "zona": "Sant Martí (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "68 reseñas Booksy"
-    },
-    {
-      "instagram": "masflow.barbershop",
-      "negocio": "Mas Flow Barber Shop",
-      "sector": "Barbería",
-      "zona": "Sant Martí (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "265 reseñas Booksy"
-    },
-    {
-      "instagram": "andradepeluqueria",
-      "negocio": "Andrade peluquería y barbería",
-      "sector": "Peluquería",
-      "zona": "Sant Martí (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "57 reseñas Booksy"
-    },
-    {
-      "instagram": "bouquet_art_bcn",
-      "negocio": "Bouquet Art BCN",
-      "sector": "Floristería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-11-30",
-      "estado": "Pendiente",
-      "nota": "Solo Instagram y Facebook"
-    },
-    {
-      "instagram": "pastisseria_tarzan",
-      "negocio": "Pastisseria Tarzan",
-      "sector": "Pastelería",
-      "zona": "Montcada i Reixac",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "676 reseñas en Google; solo Instagram y Facebook"
-    },
-    {
-      "instagram": "means.beautystudio",
-      "negocio": "Means Beauty Studio",
-      "sector": "Pestañas y cejas",
-      "zona": "Nou Barris (Barcelona)",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "313 reseñas en Fresha; solo Instagram y Fresha"
-    },
-    {
-      "instagram": "bodyandsoulbadalona",
-      "negocio": "Body and Soul Tattoo",
-      "sector": "Tatuajes",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "137 reseñas; solo Facebook e Instagram; la cuenta no está confirmada del todo"
-    },
-    {
-      "instagram": "jardinetmontcada",
-      "negocio": "El Jardinet de Montcada",
-      "sector": "Cafetería",
-      "zona": "Montcada i Reixac",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "313 reseñas en Google; solo Instagram y Facebook"
-    },
-    {
-      "instagram": "maro_estetica",
-      "negocio": "MaRo Estética",
-      "sector": "Estética",
-      "zona": "Montcada i Reixac",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "Casi 300 reseñas en Booksy; solo Booksy"
-    },
-    {
-      "instagram": "petit_salon_badalona",
-      "negocio": "Petit Salon",
-      "sector": "Peluquería",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "88 reseñas en Google; sin web"
-    },
-    {
-      "instagram": "jessicahernandezaltapeluqueria",
-      "negocio": "Jessica Hernández Alta Peluquería y Estética",
-      "sector": "Peluquería",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "Web de plantilla gratuita de ueniweb; 77 reseñas en Booksy y 28 en Treatwell"
-    },
-    {
-      "instagram": "cafeteria_18.0_badalona",
-      "negocio": "Cafetería 18.0",
-      "sector": "Cafetería",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "61 reseñas en Google; sin web"
-    },
-    {
-      "instagram": "toda_belleza_",
-      "negocio": "Toda Belleza",
-      "sector": "Estética",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "Booksy, Treatwell, Fresha y Uala; sin web"
-    },
-    {
-      "instagram": "bardetapaslasmellizas",
-      "negocio": "Bar de Tapas Las Mellizas",
-      "sector": "Bar",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "9,8 en GastroRanking; sin web"
-    },
-    {
-      "instagram": "kayros_studioo",
-      "negocio": "Kayros",
-      "sector": "Uñas",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "40 reseñas en Booksy; sin web"
-    },
-    {
-      "instagram": "perruquerianeus_bdn",
-      "negocio": "Perruqueria Neus",
-      "sector": "Peluquería",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "Facebook y Fresha; 40 reseñas en Google"
-    },
-    {
-      "instagram": "tattysilvastudio",
-      "negocio": "Tatty Silva Studio",
-      "sector": "Uñas",
-      "zona": "Montcada i Reixac",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "42 reseñas en Booksy; sin web"
-    },
-    {
-      "instagram": "chestertattooink",
-      "negocio": "Chester Tattoo",
-      "sector": "Tatuajes",
-      "zona": "Santa Coloma de Gramenet",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "28 reseñas en Google; solo Instagram y TikTok"
-    },
-    {
-      "instagram": "free_style_for_men_",
-      "negocio": "Free Style for Men",
-      "sector": "Barbería",
-      "zona": "Badalona",
-      "semana": "2026-12-07",
-      "estado": "Pendiente",
-      "nota": "Fresha y Facebook; sin web"
-    },
-    {
-      "instagram": "bartomasdesarria",
-      "negocio": "Bar Tomás de Sarrià",
-      "sector": "Bar",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Tripadvisor 875 reseñas; sin web"
-    },
-    {
-      "instagram": "tupeluestilistas",
-      "negocio": "Peluquería y Estética Tu Pelu",
-      "sector": "Peluquería y estética",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Treatwell 553 + Fresha 227 reseñas; sin web"
-    },
-    {
-      "instagram": "perrolocotattoostudio",
-      "negocio": "Perro Loco Tattoo Studio",
-      "sector": "Tatuajes",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Fresha; 657 reseñas 4,9; sin web"
-    },
-    {
-      "instagram": "fenomenail.es",
-      "negocio": "Fenomenail",
-      "sector": "Uñas y academia",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Treatwell 161 reseñas y Fresha; sin web"
-    },
-    {
-      "instagram": "casajoanasarria",
-      "negocio": "Casa Joana",
-      "sector": "Restaurante",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Tripadvisor 87 reseñas; solo Gmail"
-    },
-    {
-      "instagram": "distrito9tattoobarcelona",
-      "negocio": "Distrito 9 Tattoo",
-      "sector": "Tatuajes",
-      "zona": "Nou Barris (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "267 reseñas Google; solo Instagram y Gmail"
-    },
-    {
-      "instagram": "casadonoso_",
-      "negocio": "Casa Donoso",
-      "sector": "Restaurante y tienda gourmet",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "137 reseñas; usa Instagram como web"
-    },
-    {
-      "instagram": "maitecasado_nailsandbeauty",
-      "negocio": "Maite Casado Nails and Beauty",
-      "sector": "Uñas y estética",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Solo Fresha; sin web"
-    },
-    {
-      "instagram": "salutibenestar",
-      "negocio": "Salut i Benestar SG",
-      "sector": "Masajes y terapias",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Solo Treatwell; consulta en edificio"
-    },
-    {
-      "instagram": "ruta66_standreu",
-      "negocio": "Ruta 66",
-      "sector": "Bar musical",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Web antigua en Blogspot"
-    },
-    {
-      "instagram": "karinett_cafeteria",
-      "negocio": "Karinett Cafeteria",
-      "sector": "Cafetería",
-      "zona": "Sarrià-Sant Gervasi (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Solo Instagram y Too Good To Go"
-    },
-    {
-      "instagram": "fisiorigens",
-      "negocio": "FisiOrigens",
-      "sector": "Fisioterapia",
-      "zona": "Sant Andreu (Barcelona)",
-      "semana": "2026-12-14",
-      "estado": "Pendiente",
-      "nota": "Solo Fresha; pocas reseñas"
-    }
-  ]
+ "descripcion": "Registro de todas las cuentas propuestas para seguir. El agente semanal no repite ninguna de esta lista.",
+ "doc": "https://claude.ai/code/artifact/91354fab-0103-4369-995a-6a78dee32dc6",
+ "cuentas": [
+  {
+   "instagram": "lorenahairstudio",
+   "negocio": "Lorena Hair Studio",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "goen_estilistas",
+   "negocio": "GoEn Estilistes",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "monicaroovi",
+   "negocio": "Mónica Roovi",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "moss.hairsalon",
+   "negocio": "MOSS Hair Salon",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "urbanbarcelona82",
+   "negocio": "Urban salón de belleza",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "barberiaprince",
+   "negocio": "Barbería Prince",
+   "sector": "Barbería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Cliente",
+   "nota": "Cliente o en negociación: no proponer"
+  },
+  {
+   "instagram": "paulasalazarbeauty__",
+   "negocio": "PaulaSalazar Beauty",
+   "sector": "Cejas y pestañas",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "barber_fondo",
+   "negocio": "Barber Fondo",
+   "sector": "Barbería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "laurasoulestilistes",
+   "negocio": "Laura Soul Estilistes",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "urban28_estilistas_barbershop",
+   "negocio": "URBAN 28",
+   "sector": "Peluquería y barbería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "blowhairsalonbcn",
+   "negocio": "Blow hair salon",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "beautybyelisabeth0",
+   "negocio": "Beauty by Elisabeth",
+   "sector": "Peluquería y estética",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "nirvana_peluqueria",
+   "negocio": "Peluquería Nirvana",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "marias.spa.salon",
+   "negocio": "MARIA'S",
+   "sector": "Uñas y spa",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "conchinails",
+   "negocio": "CG Conchi Luxe Spa",
+   "sector": "Uñas y spa",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "pao.nailsbeautysalon",
+   "negocio": "Pao Nails & Beauty",
+   "sector": "Uñas",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "beautymoodbcn",
+   "negocio": "Beauty Mood Studio",
+   "sector": "Cejas y pestañas",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "el_racodepiscis",
+   "negocio": "El Racó de Piscis",
+   "sector": "Masajes",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Cliente",
+   "nota": "Cliente o en negociación: no proponer"
+  },
+  {
+   "instagram": "circular_tattoo",
+   "negocio": "Circular Tattoo",
+   "sector": "Tatuajes",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "gomina2perruquers",
+   "negocio": "Gomina 2 Perruquers",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "esteticovalle",
+   "negocio": "Centro Médico Estético Valle",
+   "sector": "Medicina estética",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "vittalesteticaavanzada",
+   "negocio": "Vittal Estética Avanzada",
+   "sector": "Estética",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "centre_mimat",
+   "negocio": "Centre Mima't",
+   "sector": "Estética",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "almaaestetica",
+   "negocio": "Alma Estética",
+   "sector": "Estética",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "mirabellestetica",
+   "negocio": "Mirabelle",
+   "sector": "Estética",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "esteticaimatgespa",
+   "negocio": "Estètica Imatge Spa",
+   "sector": "Estética y spa",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "crossfit_santacoloma",
+   "negocio": "CrossFit Santa Coloma",
+   "sector": "CrossFit",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "escueladekaratejmartinez",
+   "negocio": "Karate J. Martínez",
+   "sector": "Artes marciales",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "newdojang_kbgramenet",
+   "negocio": "New Dojang KB Gramenet",
+   "sector": "Kickboxing",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "paiyogastudio",
+   "negocio": "Pai Yoga Studio",
+   "sector": "Yoga",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "barjotacabrera",
+   "negocio": "Bar Jota Cabrera",
+   "sector": "Bar de tapas",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "mywaybyel9",
+   "negocio": "My Way 9",
+   "sector": "Bar",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "lasantacafe",
+   "negocio": "La Santa",
+   "sector": "Cafetería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "tapasmasymas",
+   "negocio": "Tapas & Más",
+   "sector": "Bar restaurante",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "pizzicato.go",
+   "negocio": "Pizzicato Go!",
+   "sector": "Pizzería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "nararestaurantbcn",
+   "negocio": "Nara restaurant japonès",
+   "sector": "Restaurante japonés",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "sus.cakes",
+   "negocio": "Su's Cakes",
+   "sector": "Pastelería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "dulciurilecrengutei",
+   "negocio": "Dulciurile Crengutei",
+   "sector": "Pastelería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "cafeteriapaladar_",
+   "negocio": "Cafetería Paladar",
+   "sector": "Cafetería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "floristeria_major",
+   "negocio": "Floristeria Major",
+   "sector": "Floristería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "sakura.floresymas",
+   "negocio": "Floristería Sakura",
+   "sector": "Floristería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "cloverwoman",
+   "negocio": "Cloverwoman",
+   "sector": "Moda",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "femakids",
+   "negocio": "Fema Kids",
+   "sector": "Moda infantil",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "joyeriaartesaniaortiz",
+   "negocio": "Joyería Ortiz",
+   "sector": "Joyería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-10-12",
+   "estado": "Seguida",
+   "nota": "Estudio inicial (doc 'Instagram de negocios de Santa Coloma')"
+  },
+  {
+   "instagram": "code.pilatesstudio",
+   "negocio": "Code Pilates Studio",
+   "sector": "Pilates",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://classpass.com/studios/code-pilates-studio-badalona. Web actual: Solo Instagram + ClassPass."
+  },
+  {
+   "instagram": "alma.salondebellezabadalona",
+   "negocio": "ALMA Salón de Belleza",
+   "sector": "Uñas y estética",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://booksy.com/es-es/138263_alma-salon-de-belleza_salon-de-unas_48852_badalona. Web actual: Solo Booksy + Treatwell."
+  },
+  {
+   "instagram": "dasbarberstudio",
+   "negocio": "DAS Barber Studio",
+   "sector": "Barbería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://booksy.com/es-es/152384_das-barber-studio_barberia_48863_barcelona. Web actual: Solo Booksy."
+  },
+  {
+   "instagram": "restaurantlandreuenc",
+   "negocio": "L'Andreuenc – Casa de Menjars",
+   "sector": "Restaurante",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://www.timeout.cat/barcelona/ca/restaurants/landreuenc. Web actual: Solo Instagram (Time Out enlaza su IG como web)."
+  },
+  {
+   "instagram": "sukha.beautysalon",
+   "negocio": "Sukha Beauty Salon",
+   "sector": "Estética",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://www.treatwell.es/establecimiento/sukha-beauty-salon/. Web actual: Solo Treatwell + Fresha."
+  },
+  {
+   "instagram": "oaxaca.brunch",
+   "negocio": "Oaxaca Café y Brunch",
+   "sector": "Cafetería",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://www.casicinco.com/restaurante/barcelona/oaxaca-cafe-y-brunch-badalona. Web actual: Solo Instagram."
+  },
+  {
+   "instagram": "latapaderadesantandreu",
+   "negocio": "La Tapadera de Sant Andreu",
+   "sector": "Bar de menú y tapas",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://pidemesa.es/restaurantes/barcelona/barcelona/la-tapadera-de-sant-andreu. Web actual: Solo Instagram + plataformas de reserva."
+  },
+  {
+   "instagram": "apex.salon_",
+   "negocio": "Apex Salon",
+   "sector": "Uñas, cejas y pestañas",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://booksy.com/es-es/19734_apex-salon_salon-de-unas_48863_barcelona. Web actual: Solo Booksy (apexsalon.es hoy es spam)."
+  },
+  {
+   "instagram": "florscassi",
+   "negocio": "Flors Cassi",
+   "sector": "Floristería",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://buscafloristeria.com/cataluna/barcelona/badalona/cassi-flores-y-plantas/. Web actual: Solo Instagram."
+  },
+  {
+   "instagram": "thegallery_tattoo",
+   "negocio": "The Gallery Tattoo",
+   "sector": "Tatuajes",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://www.paginasamarillas.es/f/badalona/the-gallery-tattoo-badalona-_233417138_000000001.html. Web actual: Solo Instagram + Facebook."
+  },
+  {
+   "instagram": "plantazero_barbers",
+   "negocio": "Planta Zero Barbers",
+   "sector": "Barbería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://booksy.com/es-es/131943_planta-zero-barbers_barberia_48863_barcelona. Web actual: Solo Booksy + Facebook."
+  },
+  {
+   "instagram": "latrobada_bdn",
+   "negocio": "Bar La Trobada",
+   "sector": "Bar",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://gastroranking.es/r/bar-la-trobada_274730/. Web actual: Solo Instagram + Facebook."
+  },
+  {
+   "instagram": "7starbarberbcn",
+   "negocio": "7star Barbershop",
+   "sector": "Barbería",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://booksy.com/es-es/612_peluqueria-7star-barbershop_barberia_48852_badalona. Web actual: Solo Booksy (su «web» es YouTube)."
+  },
+  {
+   "instagram": "ungleriadelcentre",
+   "negocio": "L'Ungleria del Centre",
+   "sector": "Uñas",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://www.bodas.net/belleza-novias/la-ungleria-del-centre--e152023. Web actual: Solo Instagram + Facebook."
+  },
+  {
+   "instagram": "eire_fisio",
+   "negocio": "Eire Esport i Rehabilitació",
+   "sector": "Fisioterapia",
+   "zona": "Badalona",
+   "semana": "2026-10-19",
+   "estado": "Pendiente",
+   "nota": "Ficha: https://www.efisioterapia.net/clinicas/3179-eire-esport-i-rehabilitacio. Web actual: Solo Instagram + Facebook."
+  },
+  {
+   "instagram": "house.of_fades",
+   "negocio": "House of Fades Sagrera",
+   "sector": "Barbería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-12",
+   "estado": "Pendiente",
+   "nota": "Ejecución extra (15-18 oct), sin antigüedad. Jueves 15 oct"
+  },
+  {
+   "instagram": "diynails_sarria",
+   "negocio": "DIY Nails",
+   "sector": "Uñas",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-12",
+   "estado": "Pendiente",
+   "nota": "Ejecución extra (15-18 oct), sin antigüedad. Jueves 15 oct"
+  },
+  {
+   "instagram": "panxacontents",
+   "negocio": "Panxacontents",
+   "sector": "Bar",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-12",
+   "estado": "Pendiente",
+   "nota": "Ejecución extra (15-18 oct), sin antigüedad. Viernes 16 oct"
+  },
+  {
+   "instagram": "nailsvivienne",
+   "negocio": "Vivienne Nails Sarrià",
+   "sector": "Uñas y estética",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-12",
+   "estado": "Pendiente",
+   "nota": "Ejecución extra (15-18 oct), sin antigüedad. Viernes 16 oct"
+  },
+  {
+   "instagram": "glamour.nails_209",
+   "negocio": "Glamour Nails",
+   "sector": "Uñas",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-12",
+   "estado": "Pendiente",
+   "nota": "Ejecución extra (15-18 oct), sin antigüedad. Sábado 17 oct"
+  },
+  {
+   "instagram": "menudobar",
+   "negocio": "Menudo Ba-Bar",
+   "sector": "Bar",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-12",
+   "estado": "Pendiente",
+   "nota": "Ejecución extra (15-18 oct), sin antigüedad. Sábado 17 oct; límite con Pedralbes, comprobar que sigue abierto"
+  },
+  {
+   "instagram": "espaidimatge",
+   "negocio": "Espai d'Imatge Sagrera",
+   "sector": "Peluquería y estética",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-10-12",
+   "estado": "Pendiente",
+   "nota": "Ejecución extra (15-18 oct), sin antigüedad. Domingo 18 oct"
+  },
+  {
+   "instagram": "budycafe",
+   "negocio": "Budy Café",
+   "sector": "Cafetería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-12",
+   "estado": "Pendiente",
+   "nota": "Ejecución extra (15-18 oct), sin antigüedad. Domingo 18 oct; comprobar que sigue abierto"
+  },
+  {
+   "instagram": "barbero.mandri",
+   "negocio": "Bar Bero",
+   "sector": "Bar de tapas",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Lunes 26 oct. Ficha: https://gastroranking.es/r/bar-bero_47949/. Web actual: Solo Instagram + directorios."
+  },
+  {
+   "instagram": "tosifpeluqueria",
+   "negocio": "Barberia Tosif",
+   "sector": "Barbería",
+   "zona": "Sant Martí (Barcelona) · Besòs i el Maresme",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Lunes 26 oct. Barrio vecino de Sant Adrià. Ficha: https://booksy.com/es-es/39354_barberia-tosif_barberia_48863_barcelona. Web actual: Solo Booksy."
+  },
+  {
+   "instagram": "luzlatin_nails",
+   "negocio": "Luzlatin_nails",
+   "sector": "Uñas",
+   "zona": "Sant Martí (Barcelona) · Diagonal Mar",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Lunes 26 oct. Barrio vecino de Sant Adrià. Ficha: https://booksy.com/es-es/21732_luzlatin-nails_salon-de-unas_48863_barcelona. Web actual: Solo Booksy + TikTok."
+  },
+  {
+   "instagram": "cafedoremandri",
+   "negocio": "Café Doré Mandri",
+   "sector": "Bar-cafetería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Martes 27 oct. Ficha: https://gastroranking.es/r/cafe-dore-mandri_48750/. Web actual: Solo IG + Facebook. Comprobar que no es cadena (@cafe_dore)."
+  },
+  {
+   "instagram": "rr_labarberia470",
+   "negocio": "RR la barbería 470",
+   "sector": "Barbería",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Martes 27 oct. Ficha: https://booksy.com/es-es/116285_rr-la-barberia-470_barberia_48930_sant-adria-de-besos. Web actual: Solo Booksy + Fresha."
+  },
+  {
+   "instagram": "cocolashesbcn",
+   "negocio": "Coco Lashes Bcn",
+   "sector": "Pestañas y uñas",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Martes 27 oct. Ficha: https://booksy.com/es-es/180111_coco-lashes-bcn_cejas-y-pestanas_48863_barcelona. Web actual: Solo Booksy + Treatwell."
+  },
+  {
+   "instagram": "elpaudesarria",
+   "negocio": "Pau de Sarrià",
+   "sector": "Bar-restaurante",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Miércoles 28 oct. Ficha: https://latocineria.es/pau-de-sarria/. Web actual: Solo IG + directorios."
+  },
+  {
+   "instagram": "albert.peluqueria",
+   "negocio": "Albert Barber Shop",
+   "sector": "Barbería",
+   "zona": "Sant Martí (Barcelona) · Besòs i el Maresme",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Miércoles 28 oct. Barrio vecino de Sant Adrià. Ficha: https://booksy.com/es-es/95808_albert-barber-shop_barberia_48863_barcelona. Web actual: Solo Booksy."
+  },
+  {
+   "instagram": "mkesmalteriabcn",
+   "negocio": "MK Esmaltería y Estética",
+   "sector": "Uñas y estética",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Miércoles 28 oct. Ficha: https://www.treatwell.es/establecimiento/mk-esmalteria-y-estetica/. Web actual: Wix gratuita + Treatwell."
+  },
+  {
+   "instagram": "acbarbersalon",
+   "negocio": "Angel Charco Barber Salon",
+   "sector": "Barbería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Jueves 29 oct. Ficha: https://booksy.com/es-es/123614_angel-charco-barber-salon_barberia_48863_barcelona. Web actual: Solo Booksy."
+  },
+  {
+   "instagram": "carla_terapeuta_holistic",
+   "negocio": "Zen Holistic",
+   "sector": "Masajes",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Jueves 29 oct. Ficha: https://booksy.com/es-es/142612_zen-holistic_masajes_48863_barcelona. Web actual: Solo Booksy + SumUp. IG con nombre de la terapeuta (enlazado desde Booksy)."
+  },
+  {
+   "instagram": "charles.beauty",
+   "negocio": "Hair by Charles",
+   "sector": "Peluquería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Jueves 29 oct. Ficha: https://booksy.com/es-es/129356_hair-by-charles-barcelona_peluqueria_48863_barcelona. Web actual: Solo Booksy + Treatwell + Facebook."
+  },
+  {
+   "instagram": "raquel_doley",
+   "negocio": "Doley Assessoria i Imatge Personal",
+   "sector": "Peluquería e imagen",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Viernes 30 oct. Ficha: https://booksy.com/es-es/158862_doley-assessoria-i-imatge-personal_peluqueria_48863_barcelona. Web actual: Solo Booksy. IG con nombre de la dueña (enlazado desde Booksy)."
+  },
+  {
+   "instagram": "airesdebellezasantadria",
+   "negocio": "Aires de Belleza",
+   "sector": "Estética",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Viernes 30 oct. Ficha: https://www.treatwell.es/establecimiento/aires-de-belleza/. Web actual: Solo Treatwell."
+  },
+  {
+   "instagram": "abaqueperruqueria",
+   "negocio": "Abaque Perruqueria",
+   "sector": "Peluquería",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-10-26",
+   "estado": "Pendiente",
+   "nota": "Viernes 30 oct. Ficha: https://www.fresha.com/lvp/abaque-perruqueria-carrer-de-les-monges-sant-adria-de-besos-BK1WPJ. Web actual: Fresha sin activar + Facebook."
+  },
+  {
+   "instagram": "fujitaka_teppan",
+   "negocio": "Fujitaka",
+   "sector": "Restaurante japonés",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Lunes · 1.251 reseñas y sin web para carta ni reservas · Solo Instagram + Facebook"
+  },
+  {
+   "instagram": "nailsbymarluc.es",
+   "negocio": "Nails by Marluc",
+   "sector": "Uñas",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Lunes · 665 reseñas 4,9 y ninguna web propia · Solo Booksy"
+  },
+  {
+   "instagram": "rayanthebarber",
+   "negocio": "Rayan's Barber",
+   "sector": "Barbería",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Lunes · 259 reseñas 5,0; todo pasa por Booksy · Solo Booksy"
+  },
+  {
+   "instagram": "bar.manhattanbdn",
+   "negocio": "Bar Manhattan",
+   "sector": "Bar de tapas",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Martes · 532 reseñas en Google y la carta sin web · Solo Instagram + directorios"
+  },
+  {
+   "instagram": "nina.theclub",
+   "negocio": "Nina Self Care Club",
+   "sector": "Uñas y estética",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Martes · 334 reseñas; marca cuidada que pide web propia · Solo Booksy"
+  },
+  {
+   "instagram": "sphairstudioo",
+   "negocio": "SP Hair Studio",
+   "sector": "Barbería",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Martes · 192 reseñas 5,0 y ninguna web · Solo Booksy"
+  },
+  {
+   "instagram": "mimate_esthetic",
+   "negocio": "Mímate esthetic",
+   "sector": "Estética",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Miércoles · 202 reseñas y tratamientos sin web que los ordene · Solo Booksy"
+  },
+  {
+   "instagram": "d.unabarbershop",
+   "negocio": "D-UNA Barbershop Studio",
+   "sector": "Barbería",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Miércoles · 181 reseñas; reservas propias le ahorran comisiones · Solo Booksy"
+  },
+  {
+   "instagram": "estilisteshaircafe",
+   "negocio": "Estilistes Hair Café",
+   "sector": "Peluquería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Miércoles · Peina novias y no tiene web donde enseñarlo · Solo Instagram + Bodas.net"
+  },
+  {
+   "instagram": "elsalondelidia",
+   "negocio": "El Salón de Lidia",
+   "sector": "Peluquería",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Jueves · 149 reseñas 5,0 y ninguna web propia · Solo Booksy"
+  },
+  {
+   "instagram": "pancake_pasteleria",
+   "negocio": "Pan Cake Fleca Pastisseria",
+   "sector": "Pastelería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Jueves · Tartas por encargo sin web para pedidos · Solo Instagram + Too Good To Go"
+  },
+  {
+   "instagram": "lashes_badalona",
+   "negocio": "Fetitxe Lashes Studio",
+   "sector": "Pestañas y estética",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Jueves · 103 reseñas 5,0; mil servicios sin web clara · Solo Booksy"
+  },
+  {
+   "instagram": "peluqueria_barberia_el_punt",
+   "negocio": "Peluquería Barbería El Punt",
+   "sector": "Peluquería y barbería",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Viernes · 155 reseñas 4,9 y solo Booksy y Facebook · Solo Booksy + Facebook"
+  },
+  {
+   "instagram": "selidortattoo",
+   "negocio": "Selidor Tattoo Studio",
+   "sector": "Tatuajes",
+   "zona": "Badalona",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Viernes · Portafolio solo en Instagram; web con galería y citas · Solo Instagram + directorios"
+  },
+  {
+   "instagram": "balam__studio",
+   "negocio": "Balam Studio",
+   "sector": "Tatuajes",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-02",
+   "estado": "Pendiente",
+   "nota": "Viernes · Pocas reseñas: una web le ayuda a salir en Google · Solo Instagram"
+  },
+  {
+   "instagram": "coralmardetapas",
+   "negocio": "Coral Mar de Tapas",
+   "sector": "Bar de tapas",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Lunes · 1.234 reseñas Google, sin web"
+  },
+  {
+   "instagram": "liniaestetica_sandreu",
+   "negocio": "Línia Estètica Sant Andreu",
+   "sector": "Estética",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Lunes · 772 reseñas Treatwell, solo apps"
+  },
+  {
+   "instagram": "novellabarberia",
+   "negocio": "Novella Barberia",
+   "sector": "Barbería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Lunes · 229 reseñas Booksy, solo Booksy"
+  },
+  {
+   "instagram": "elcomensalrestaurant",
+   "negocio": "El Comensal",
+   "sector": "Restaurante",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Martes · 817 reseñas Google, sin web"
+  },
+  {
+   "instagram": "salvajes_barbershop",
+   "negocio": "Salvajes Barber Shop",
+   "sector": "Barbería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Martes · 492 reseñas Booksy, solo Booksy"
+  },
+  {
+   "instagram": "kellanails_navas",
+   "negocio": "Kella Nails",
+   "sector": "Uñas",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Martes · 464 reseñas Treatwell, solo Treatwell"
+  },
+  {
+   "instagram": "la.vicicleta",
+   "negocio": "La Vicicleta",
+   "sector": "Vermutería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Miércoles · 602 reseñas Google, solo Instagram"
+  },
+  {
+   "instagram": "calma_terapias_de_peluqueria",
+   "negocio": "Calma Terapias de Peluquería",
+   "sector": "Peluquería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Miércoles · 414 reseñas Treatwell, solo apps"
+  },
+  {
+   "instagram": "sende.studio",
+   "negocio": "Sendé Studio",
+   "sector": "Barbería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Miércoles · 196 reseñas Booksy, solo Booksy"
+  },
+  {
+   "instagram": "llevatapes",
+   "negocio": "Llevatapes",
+   "sector": "Bar de vinos",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Jueves · 245 reseñas Google, dominio sin web activa"
+  },
+  {
+   "instagram": "lossantos_barberstudio",
+   "negocio": "Los Santos BarberStudio",
+   "sector": "Barbería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Jueves · 236 reseñas Booksy, solo apps"
+  },
+  {
+   "instagram": "coccolebarcelona",
+   "negocio": "Coccole Barcelona",
+   "sector": "Peluquería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Jueves · ~100 reseñas Treatwell, sin web"
+  },
+  {
+   "instagram": "pizzeriamaragall",
+   "negocio": "Pizzeria Maragall",
+   "sector": "Pizzería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Viernes · 4,9 Tripadvisor, web de plantilla eatbu"
+  },
+  {
+   "instagram": "sheilaportelahairsalon",
+   "negocio": "Sheila Portela Hair Salon",
+   "sector": "Peluquería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Viernes · 82 reseñas Booksy, sin web"
+  },
+  {
+   "instagram": "_beautynatura.fli",
+   "negocio": "Beauty Natura Estética",
+   "sector": "Estética y uñas",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-09",
+   "estado": "Pendiente",
+   "nota": "Viernes · Booksy + Treatwell, sin web"
+  },
+  {
+   "instagram": "churreria_manchega",
+   "negocio": "Xurrería Manchega",
+   "sector": "Churrería y cafetería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "Casi 2.000 reseñas Google, Solete Repsol; solo Instagram"
+  },
+  {
+   "instagram": "diamondnailsbcn",
+   "negocio": "Diamond Nails",
+   "sector": "Uñas y pestañas",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "959 reseñas 4,9 Treatwell; solo Treatwell + Fresha"
+  },
+  {
+   "instagram": "inici_restaurant",
+   "negocio": "L'inici",
+   "sector": "Restaurante",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "~940 reseñas 4,8; solo Instagram + Facebook"
+  },
+  {
+   "instagram": "la_canyella",
+   "negocio": "La Canyella",
+   "sector": "Restaurante",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "927 opiniones; solo Instagram + Facebook"
+  },
+  {
+   "instagram": "lorena_dorado_beauty_spa",
+   "negocio": "Lorena Dorado Centro Estética",
+   "sector": "Estética",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "430+ reseñas 4,9 Booksy; solo Booksy + Fresha"
+  },
+  {
+   "instagram": "teilorbarber",
+   "negocio": "Teilor Barber Shop",
+   "sector": "Barbería",
+   "zona": "Sant Martí (Barcelona)",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "253 reseñas 5,0 Booksy; Gran Via 1144, junto a Sant Adrià"
+  },
+  {
+   "instagram": "lataulavella",
+   "negocio": "La Taula Vella",
+   "sector": "Bar de tapas",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "735 reseñas; solo Instagram + Facebook"
+  },
+  {
+   "instagram": "barberia.labodega",
+   "negocio": "Barbería La Bodega",
+   "sector": "Barbería",
+   "zona": "Sant Martí (Barcelona)",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "213 reseñas 5,0 Booksy; dos locales (Maresme 210 y Rambla de Prim)"
+  },
+  {
+   "instagram": "elracodelcafesantacolomacentre",
+   "negocio": "El Racó del Cafè",
+   "sector": "Cafetería",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "722 reseñas Google; solo Instagram + Facebook"
+  },
+  {
+   "instagram": "bar.andurinas",
+   "negocio": "Bar Anduriñas",
+   "sector": "Bar de tapas",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "610 reseñas Google; solo Instagram + Facebook"
+  },
+  {
+   "instagram": "ana_fornieles",
+   "negocio": "Ana Fornieles",
+   "sector": "Uñas",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "127 reseñas 5,0 Booksy; solo Booksy"
+  },
+  {
+   "instagram": "idillicbcn",
+   "negocio": "Idíl·lic Restaurant",
+   "sector": "Restaurante",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "9,3 TheFork; dominio idillic.restaurant en 'próximamente'"
+  },
+  {
+   "instagram": "marmedinaestilistesbarber",
+   "negocio": "Salón Mar Medina Estilistas",
+   "sector": "Peluquería y barbería",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "58 reseñas 4,9 Booksy; solo Booksy + Fresha + Facebook"
+  },
+  {
+   "instagram": "addis.nails.19",
+   "negocio": "Addi's Nails",
+   "sector": "Uñas",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "Pocas reseñas públicas; solo Instagram + Fresha"
+  },
+  {
+   "instagram": "elrestaurantdelateneuadrianenc",
+   "negocio": "Restaurant Ateneu Adrianenc",
+   "sector": "Restaurante",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-11-16",
+   "estado": "Pendiente",
+   "nota": "14 reseñas Tripadvisor sin reclamar; solo Instagram + Facebook"
+  },
+  {
+   "instagram": "cafeseveral",
+   "negocio": "Several Cafè",
+   "sector": "Cafetería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "2.000 reseñas; comprobar si severalcafe.com funciona"
+  },
+  {
+   "instagram": "peluqueriaiestetica_mariamb",
+   "negocio": "Mariam B. Peluquería y Estética",
+   "sector": "Peluquería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "861 reseñas Treatwell, sin web"
+  },
+  {
+   "instagram": "mel_bellesa",
+   "negocio": "Mel Bellesa",
+   "sector": "Estética",
+   "zona": "Badalona",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "510 reseñas 5★ Treatwell, sin web"
+  },
+  {
+   "instagram": "barolivacafeteria",
+   "negocio": "Bar Oliva",
+   "sector": "Bar",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "1.461 reseñas Google, solo IG/TikTok"
+  },
+  {
+   "instagram": "unyozisalon",
+   "negocio": "Unyozi Salon",
+   "sector": "Peluquería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "Congrés-Indians; 341 reseñas Treatwell"
+  },
+  {
+   "instagram": "happynailsbdn",
+   "negocio": "Happy Nails BDN",
+   "sector": "Uñas",
+   "zona": "Badalona",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "269 reseñas Treatwell, sin web"
+  },
+  {
+   "instagram": "lafontdelasagrera",
+   "negocio": "La Font de la Sagrera",
+   "sector": "Restaurante",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "La Sagrera; web rota con datos de un camping"
+  },
+  {
+   "instagram": "embarcaderobdn",
+   "negocio": "Bar Cafetería Embarcadero",
+   "sector": "Bar-cafetería",
+   "zona": "Badalona",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "636 reseñas; carta en plantilla eatbu"
+  },
+  {
+   "instagram": "hairsalonbyjc_oficial",
+   "negocio": "Hair Salon by JC",
+   "sector": "Peluquería",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "La Sagrera; 288 reseñas Treatwell"
+  },
+  {
+   "instagram": "empanadasalmacen",
+   "negocio": "Almacén de Empanadas",
+   "sector": "Restaurante",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "~400 reseñas Google, solo IG"
+  },
+  {
+   "instagram": "pastisserialavila",
+   "negocio": "Pastisseria La Vila",
+   "sector": "Pastelería",
+   "zona": "Badalona",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "Solo Facebook + IG"
+  },
+  {
+   "instagram": "om.tao.badalona",
+   "negocio": "OM·TAO Badalona",
+   "sector": "Yoga",
+   "zona": "Badalona",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "Solo Momoyoga"
+  },
+  {
+   "instagram": "ukiyo.ramen_",
+   "negocio": "Ukiyo Ramen",
+   "sector": "Restaurante",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "Solo IG + Just Eat"
+  },
+  {
+   "instagram": "barberia_gilbert_bdn",
+   "negocio": "Barberia Gilbert BDN",
+   "sector": "Barbería",
+   "zona": "Badalona",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "46 reseñas, solo IG"
+  },
+  {
+   "instagram": "labonicafloristeria",
+   "negocio": "Floristeria La Bonica",
+   "sector": "Floristería",
+   "zona": "Badalona",
+   "semana": "2026-11-23",
+   "estado": "Pendiente",
+   "nota": "Pocas reseñas; solo Facebook + IG"
+  },
+  {
+   "instagram": "salontnails",
+   "negocio": "Salón T-Nails Mitre",
+   "sector": "Uñas",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "1.246 reseñas Treatwell; solo Linktree"
+  },
+  {
+   "instagram": "sc.susana.cosme",
+   "negocio": "Susana Cosme",
+   "sector": "Estética",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "1.135 reseñas Treatwell; web de plantilla One.com"
+  },
+  {
+   "instagram": "sotavent_bar",
+   "negocio": "Sotavent Cocktail Bar",
+   "sector": "Bar",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "Solo demo lovable.app sin autor; revisar antes de escribir"
+  },
+  {
+   "instagram": "navarroperruquers",
+   "negocio": "Peluquería Navarro",
+   "sector": "Peluquería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "889 reseñas Treatwell; dominio antiguo sin verificar"
+  },
+  {
+   "instagram": "enricbarber",
+   "negocio": "Enric Barber",
+   "sector": "Barbería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "660 reseñas Booksy"
+  },
+  {
+   "instagram": "nailsbyjudit",
+   "negocio": "Nails by Judit",
+   "sector": "Uñas",
+   "zona": "Sant Martí (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "141 reseñas Booksy"
+  },
+  {
+   "instagram": "gjsalons",
+   "negocio": "Gj Salons Perruqueries",
+   "sector": "Peluquería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "866 reseñas Treatwell"
+  },
+  {
+   "instagram": "thekingbarbershopbcn",
+   "negocio": "The King Barbershop",
+   "sector": "Barbería",
+   "zona": "Sant Martí (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "295 reseñas Booksy"
+  },
+  {
+   "instagram": "ronnaesthetic.glow",
+   "negocio": "Ronna Esthetic Glow",
+   "sector": "Estética",
+   "zona": "Sant Martí (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "52 reseñas Booksy"
+  },
+  {
+   "instagram": "the_barber_of_seville_bcn",
+   "negocio": "The Barber of Seville BCN",
+   "sector": "Barbería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "297 reseñas Booksy; web = microsite Booksy"
+  },
+  {
+   "instagram": "bloom.alisadosorganicos",
+   "negocio": "Bloom Alisados Orgánicos",
+   "sector": "Peluquería",
+   "zona": "Sant Adrià de Besòs",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "281 reseñas Booksy; mismo local que Lorena Dorado"
+  },
+  {
+   "instagram": "nara_beauty_nails",
+   "negocio": "Nara Beauty Nails",
+   "sector": "Uñas",
+   "zona": "Sant Martí (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "68 reseñas Booksy"
+  },
+  {
+   "instagram": "masflow.barbershop",
+   "negocio": "Mas Flow Barber Shop",
+   "sector": "Barbería",
+   "zona": "Sant Martí (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "265 reseñas Booksy"
+  },
+  {
+   "instagram": "andradepeluqueria",
+   "negocio": "Andrade peluquería y barbería",
+   "sector": "Peluquería",
+   "zona": "Sant Martí (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "57 reseñas Booksy"
+  },
+  {
+   "instagram": "bouquet_art_bcn",
+   "negocio": "Bouquet Art BCN",
+   "sector": "Floristería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-11-30",
+   "estado": "Pendiente",
+   "nota": "Solo Instagram y Facebook"
+  },
+  {
+   "instagram": "pastisseria_tarzan",
+   "negocio": "Pastisseria Tarzan",
+   "sector": "Pastelería",
+   "zona": "Montcada i Reixac",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "676 reseñas en Google; solo Instagram y Facebook"
+  },
+  {
+   "instagram": "means.beautystudio",
+   "negocio": "Means Beauty Studio",
+   "sector": "Pestañas y cejas",
+   "zona": "Nou Barris (Barcelona)",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "313 reseñas en Fresha; solo Instagram y Fresha"
+  },
+  {
+   "instagram": "bodyandsoulbadalona",
+   "negocio": "Body and Soul Tattoo",
+   "sector": "Tatuajes",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "137 reseñas; solo Facebook e Instagram; la cuenta no está confirmada del todo"
+  },
+  {
+   "instagram": "jardinetmontcada",
+   "negocio": "El Jardinet de Montcada",
+   "sector": "Cafetería",
+   "zona": "Montcada i Reixac",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "313 reseñas en Google; solo Instagram y Facebook"
+  },
+  {
+   "instagram": "maro_estetica",
+   "negocio": "MaRo Estética",
+   "sector": "Estética",
+   "zona": "Montcada i Reixac",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Casi 300 reseñas en Booksy; solo Booksy"
+  },
+  {
+   "instagram": "petit_salon_badalona",
+   "negocio": "Petit Salon",
+   "sector": "Peluquería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "88 reseñas en Google; sin web"
+  },
+  {
+   "instagram": "jessicahernandezaltapeluqueria",
+   "negocio": "Jessica Hernández Alta Peluquería y Estética",
+   "sector": "Peluquería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Web de plantilla gratuita de ueniweb; 77 reseñas en Booksy y 28 en Treatwell"
+  },
+  {
+   "instagram": "cafeteria_18.0_badalona",
+   "negocio": "Cafetería 18.0",
+   "sector": "Cafetería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "61 reseñas en Google; sin web"
+  },
+  {
+   "instagram": "toda_belleza_",
+   "negocio": "Toda Belleza",
+   "sector": "Estética",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Booksy, Treatwell, Fresha y Uala; sin web"
+  },
+  {
+   "instagram": "bardetapaslasmellizas",
+   "negocio": "Bar de Tapas Las Mellizas",
+   "sector": "Bar",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "9,8 en GastroRanking; sin web"
+  },
+  {
+   "instagram": "kayros_studioo",
+   "negocio": "Kayros",
+   "sector": "Uñas",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "40 reseñas en Booksy; sin web"
+  },
+  {
+   "instagram": "perruquerianeus_bdn",
+   "negocio": "Perruqueria Neus",
+   "sector": "Peluquería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Facebook y Fresha; 40 reseñas en Google"
+  },
+  {
+   "instagram": "tattysilvastudio",
+   "negocio": "Tatty Silva Studio",
+   "sector": "Uñas",
+   "zona": "Montcada i Reixac",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "42 reseñas en Booksy; sin web"
+  },
+  {
+   "instagram": "chestertattooink",
+   "negocio": "Chester Tattoo",
+   "sector": "Tatuajes",
+   "zona": "Santa Coloma de Gramenet",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "28 reseñas en Google; solo Instagram y TikTok"
+  },
+  {
+   "instagram": "free_style_for_men_",
+   "negocio": "Free Style for Men",
+   "sector": "Barbería",
+   "zona": "Badalona",
+   "semana": "2026-12-07",
+   "estado": "Pendiente",
+   "nota": "Fresha y Facebook; sin web"
+  },
+  {
+   "instagram": "bartomasdesarria",
+   "negocio": "Bar Tomás de Sarrià",
+   "sector": "Bar",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Tripadvisor 875 reseñas; sin web"
+  },
+  {
+   "instagram": "tupeluestilistas",
+   "negocio": "Peluquería y Estética Tu Pelu",
+   "sector": "Peluquería y estética",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Treatwell 553 + Fresha 227 reseñas; sin web"
+  },
+  {
+   "instagram": "perrolocotattoostudio",
+   "negocio": "Perro Loco Tattoo Studio",
+   "sector": "Tatuajes",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Fresha; 657 reseñas 4,9; sin web"
+  },
+  {
+   "instagram": "fenomenail.es",
+   "negocio": "Fenomenail",
+   "sector": "Uñas y academia",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Treatwell 161 reseñas y Fresha; sin web"
+  },
+  {
+   "instagram": "casajoanasarria",
+   "negocio": "Casa Joana",
+   "sector": "Restaurante",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Tripadvisor 87 reseñas; solo Gmail"
+  },
+  {
+   "instagram": "distrito9tattoobarcelona",
+   "negocio": "Distrito 9 Tattoo",
+   "sector": "Tatuajes",
+   "zona": "Nou Barris (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "267 reseñas Google; solo Instagram y Gmail"
+  },
+  {
+   "instagram": "casadonoso_",
+   "negocio": "Casa Donoso",
+   "sector": "Restaurante y tienda gourmet",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "137 reseñas; usa Instagram como web"
+  },
+  {
+   "instagram": "maitecasado_nailsandbeauty",
+   "negocio": "Maite Casado Nails and Beauty",
+   "sector": "Uñas y estética",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Solo Fresha; sin web"
+  },
+  {
+   "instagram": "salutibenestar",
+   "negocio": "Salut i Benestar SG",
+   "sector": "Masajes y terapias",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Solo Treatwell; consulta en edificio"
+  },
+  {
+   "instagram": "ruta66_standreu",
+   "negocio": "Ruta 66",
+   "sector": "Bar musical",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Web antigua en Blogspot"
+  },
+  {
+   "instagram": "karinett_cafeteria",
+   "negocio": "Karinett Cafeteria",
+   "sector": "Cafetería",
+   "zona": "Sarrià-Sant Gervasi (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Solo Instagram y Too Good To Go"
+  },
+  {
+   "instagram": "fisiorigens",
+   "negocio": "FisiOrigens",
+   "sector": "Fisioterapia",
+   "zona": "Sant Andreu (Barcelona)",
+   "semana": "2026-12-14",
+   "estado": "Pendiente",
+   "nota": "Solo Fresha; pocas reseñas"
+  }
+ ]
 }
