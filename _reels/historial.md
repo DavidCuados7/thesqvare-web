@@ -81,3 +81,7 @@ Carrusel 2026-12-02 "En fiestas, cada reserva cuenta. ¿Dónde la hacen?" (app d
 Carrusel 2026-12-09 "¿Tus reservas van a una app o a tu web?" (app de reservas vs. tu web, Pack Completo)
 Reel 2026-12-14 "¿Tu mesa la vende una app?" (plataforma de reservas vs. tu web, Pack Completo; sin carrusel esta semana por el límite de 20/mes)
 Reel 2026-12-21 "Quiere cita contigo. La app le da diez." (app de reservas vs. tu web, Pack Completo; sin carrusel esta semana por el límite de 20/mes)
+| 2026-12-28 | plataforma bar | Tu bar, el quinto de la lista. |
+| 2026-12-30 | antes bar | ¿Tu web cierra antes que tu bar? |
+| 2027-01-01 | barber | Primer corte del año, reservado. |
+Reel 2026-12-28 "Tu bar, el quinto de la lista." (plataforma de reservas vs. tu web, Pack Completo; sin carrusel esta semana por el límite de 20/mes)
